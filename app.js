@@ -106,6 +106,44 @@ const courseData = {
           { category: "Entomophagy", points: 20, q: "What is the scientific word for eating insects—and how many people worldwide already eat them?", answer: "Entomophagy — about 2 billion people worldwide!" },
           { category: "Food Culture", points: 15, q: "What famous Japanese raw-fish dish once seemed unusual to Westerners before becoming popular?", answer: "Sushi!" },
           { category: "Bonus Debate", points: 25, q: "TEAM CHALLENGE: Pitch cricket-flour cookies to your classmates in 2 English sentences!", answer: "Teacher awards points for creative, persuasive English!" }
+        ],
+        secretMessages: [
+          {
+            title: "Lab-Grown Meat Secret",
+            topic: "Lab-Grown Meat",
+            prompt: "A secret message about lab-grown meat is hidden below using animal emojis. Can you crack the code?",
+            code: "🦎🐯 / 🐯🐜🐍🐯🐘🐍 / 🦁🦎🐨🐘 / 🐰🐘🐜🦁 / 🐵🐘🐜🐯 / 🐻🦄🐯 / 🦎🐯 / 🦎🐍 / 🦁🐜🐻➖🦒🐰🐙🐺🐦",
+            answer: "IT TASTES LIKE REAL MEAT BUT IT IS LAB-GROWN",
+            hints: ["🦎 = Iguana", "🐦 = Nightingale"],
+            animalKey: [{"letter": "A", "emoji": "🐜", "animal": "Ant"}, {"letter": "B", "emoji": "🐻", "animal": "Bear"}, {"letter": "E", "emoji": "🐘", "animal": "Elephant"}, {"letter": "G", "emoji": "🦒", "animal": "Giraffe"}, {"letter": "I", "emoji": "🦎", "animal": "Iguana"}, {"letter": "K", "emoji": "🐨", "animal": "Koala"}, {"letter": "L", "emoji": "🦁", "animal": "Lion"}, {"letter": "M", "emoji": "🐵", "animal": "Monkey"}, {"letter": "N", "emoji": "🐦", "animal": "Nightingale"}, {"letter": "O", "emoji": "🐙", "animal": "Octopus"}, {"letter": "R", "emoji": "🐰", "animal": "Rabbit"}, {"letter": "S", "emoji": "🐍", "animal": "Snake"}, {"letter": "T", "emoji": "🐯", "animal": "Tiger"}, {"letter": "U", "emoji": "🦄", "animal": "Unicorn"}, {"letter": "W", "emoji": "🐺", "animal": "Wolf"}]
+          },
+          {
+            title: "Vertical Farming Secret",
+            topic: "Vertical Farming",
+            prompt: "Crack this animal-emoji code to uncover how vertical farms grow fresh vegetables inside cities!",
+            code: "🐼🦁🐜🐦🐯🐍 / 🦒🐰🐙🐺 / 🦎🐦🐶🐙🐙🐰🐍 / 🦎🐦 / 🐯🐜🦁🦁 / 🐍🐯🐜🐱🐨🐍",
+            answer: "PLANTS GROW INDOORS IN TALL STACKS",
+            hints: ["🦎 = Iguana", "🐦 = Nightingale", "🐼 = Panda"],
+            animalKey: [{"letter": "A", "emoji": "🐜", "animal": "Ant"}, {"letter": "C", "emoji": "🐱", "animal": "Cat"}, {"letter": "D", "emoji": "🐶", "animal": "Dog"}, {"letter": "G", "emoji": "🦒", "animal": "Giraffe"}, {"letter": "I", "emoji": "🦎", "animal": "Iguana"}, {"letter": "K", "emoji": "🐨", "animal": "Koala"}, {"letter": "L", "emoji": "🦁", "animal": "Lion"}, {"letter": "N", "emoji": "🐦", "animal": "Nightingale"}, {"letter": "O", "emoji": "🐙", "animal": "Octopus"}, {"letter": "P", "emoji": "🐼", "animal": "Panda"}, {"letter": "R", "emoji": "🐰", "animal": "Rabbit"}, {"letter": "S", "emoji": "🐍", "animal": "Snake"}, {"letter": "T", "emoji": "🐯", "animal": "Tiger"}, {"letter": "W", "emoji": "🐺", "animal": "Wolf"}]
+          },
+          {
+            title: "Entomophagy Secret",
+            topic: "Eating Insects",
+            prompt: "Decode this secret message to discover why scientists think edible insects are a smart food!",
+            code: "🐻🦄🦒🐍 / 🐜🐰🐘 / 🐸🦄🦁🦁 / 🐙🐸 / 🐼🐰🐙🐯🐘🦎🐦",
+            answer: "BUGS ARE FULL OF PROTEIN",
+            hints: ["🦎 = Iguana", "🐦 = Nightingale", "🐸 = Frog"],
+            animalKey: [{"letter": "A", "emoji": "🐜", "animal": "Ant"}, {"letter": "B", "emoji": "🐻", "animal": "Bear"}, {"letter": "E", "emoji": "🐘", "animal": "Elephant"}, {"letter": "F", "emoji": "🐸", "animal": "Frog"}, {"letter": "G", "emoji": "🦒", "animal": "Giraffe"}, {"letter": "I", "emoji": "🦎", "animal": "Iguana"}, {"letter": "L", "emoji": "🦁", "animal": "Lion"}, {"letter": "N", "emoji": "🐦", "animal": "Nightingale"}, {"letter": "O", "emoji": "🐙", "animal": "Octopus"}, {"letter": "P", "emoji": "🐼", "animal": "Panda"}, {"letter": "R", "emoji": "🐰", "animal": "Rabbit"}, {"letter": "S", "emoji": "🐍", "animal": "Snake"}, {"letter": "T", "emoji": "🐯", "animal": "Tiger"}, {"letter": "U", "emoji": "🦄", "animal": "Unicorn"}]
+          },
+          {
+            title: "Future Plate Secret",
+            topic: "Future Farming",
+            prompt: "Crack this final animal-emoji cipher to reveal a big benefit of future farming!",
+            code: "🐍🐵🐜🐰🐯 / 🐸🐜🐰🐵🐍 / 🐦🐘🐘🐶 / 🦁🐘🐍🐍 / 🐺🐜🐯🐘🐰",
+            answer: "SMART FARMS NEED LESS WATER",
+            hints: ["🐦 = Nightingale", "🐸 = Frog", "🐺 = Wolf"],
+            animalKey: [{"letter": "A", "emoji": "🐜", "animal": "Ant"}, {"letter": "D", "emoji": "🐶", "animal": "Dog"}, {"letter": "E", "emoji": "🐘", "animal": "Elephant"}, {"letter": "F", "emoji": "🐸", "animal": "Frog"}, {"letter": "L", "emoji": "🦁", "animal": "Lion"}, {"letter": "M", "emoji": "🐵", "animal": "Monkey"}, {"letter": "N", "emoji": "🐦", "animal": "Nightingale"}, {"letter": "R", "emoji": "🐰", "animal": "Rabbit"}, {"letter": "S", "emoji": "🐍", "animal": "Snake"}, {"letter": "T", "emoji": "🐯", "animal": "Tiger"}, {"letter": "W", "emoji": "🐺", "animal": "Wolf"}]
+          }
         ]
       }
     },
@@ -208,6 +246,44 @@ const courseData = {
           { category: "Entomophagy", points: 15, q: "Name TWO essential nutrients found in crickets besides protein.", answer: "Iron, zinc, or vitamin B12." },
           { category: "Food Psychology", points: 15, q: "Which TWO now-popular foods were once considered unusual or 'poor people's food'?", answer: "Lobster and sushi!" },
           { category: "Bonus Debate", points: 25, q: "TEAM CHALLENGE: Your city has one empty skyscraper—should it become a vertical farm or a cultivated-meat lab? Defend your choice in 20 seconds!", answer: "Teacher awards points for strongest English argument & teamwork!" }
+        ],
+        secretMessages: [
+          {
+            title: "Lab-Grown Meat Secret",
+            topic: "Lab-Grown Meat",
+            prompt: "A secret message about lab-grown meat is hidden below using animal emojis. Can you crack the code?",
+            code: "🦎🐯 / 🐯🐜🐍🐯🐘🐍 / 🦁🦎🐨🐘 / 🐰🐘🐜🦁 / 🐵🐘🐜🐯 / 🐻🦄🐯 / 🦎🐯 / 🦎🐍 / 🦁🐜🐻➖🦒🐰🐙🐺🐦",
+            answer: "IT TASTES LIKE REAL MEAT BUT IT IS LAB-GROWN",
+            hints: ["🦎 = Iguana", "🐦 = Nightingale"],
+            animalKey: [{"letter": "A", "emoji": "🐜", "animal": "Ant"}, {"letter": "B", "emoji": "🐻", "animal": "Bear"}, {"letter": "E", "emoji": "🐘", "animal": "Elephant"}, {"letter": "G", "emoji": "🦒", "animal": "Giraffe"}, {"letter": "I", "emoji": "🦎", "animal": "Iguana"}, {"letter": "K", "emoji": "🐨", "animal": "Koala"}, {"letter": "L", "emoji": "🦁", "animal": "Lion"}, {"letter": "M", "emoji": "🐵", "animal": "Monkey"}, {"letter": "N", "emoji": "🐦", "animal": "Nightingale"}, {"letter": "O", "emoji": "🐙", "animal": "Octopus"}, {"letter": "R", "emoji": "🐰", "animal": "Rabbit"}, {"letter": "S", "emoji": "🐍", "animal": "Snake"}, {"letter": "T", "emoji": "🐯", "animal": "Tiger"}, {"letter": "U", "emoji": "🦄", "animal": "Unicorn"}, {"letter": "W", "emoji": "🐺", "animal": "Wolf"}]
+          },
+          {
+            title: "Vertical Farming Secret",
+            topic: "Vertical Farming",
+            prompt: "Crack this animal-emoji code to uncover how vertical farms grow fresh vegetables inside cities!",
+            code: "🐼🦁🐜🐦🐯🐍 / 🦒🐰🐙🐺 / 🦎🐦🐶🐙🐙🐰🐍 / 🦎🐦 / 🐯🐜🦁🦁 / 🐍🐯🐜🐱🐨🐍",
+            answer: "PLANTS GROW INDOORS IN TALL STACKS",
+            hints: ["🦎 = Iguana", "🐦 = Nightingale", "🐼 = Panda"],
+            animalKey: [{"letter": "A", "emoji": "🐜", "animal": "Ant"}, {"letter": "C", "emoji": "🐱", "animal": "Cat"}, {"letter": "D", "emoji": "🐶", "animal": "Dog"}, {"letter": "G", "emoji": "🦒", "animal": "Giraffe"}, {"letter": "I", "emoji": "🦎", "animal": "Iguana"}, {"letter": "K", "emoji": "🐨", "animal": "Koala"}, {"letter": "L", "emoji": "🦁", "animal": "Lion"}, {"letter": "N", "emoji": "🐦", "animal": "Nightingale"}, {"letter": "O", "emoji": "🐙", "animal": "Octopus"}, {"letter": "P", "emoji": "🐼", "animal": "Panda"}, {"letter": "R", "emoji": "🐰", "animal": "Rabbit"}, {"letter": "S", "emoji": "🐍", "animal": "Snake"}, {"letter": "T", "emoji": "🐯", "animal": "Tiger"}, {"letter": "W", "emoji": "🐺", "animal": "Wolf"}]
+          },
+          {
+            title: "Entomophagy Secret",
+            topic: "Eating Insects",
+            prompt: "Decode this secret message to discover why scientists think edible insects are a smart food!",
+            code: "🐻🦄🦒🐍 / 🐜🐰🐘 / 🐸🦄🦁🦁 / 🐙🐸 / 🐼🐰🐙🐯🐘🦎🐦",
+            answer: "BUGS ARE FULL OF PROTEIN",
+            hints: ["🦎 = Iguana", "🐦 = Nightingale", "🐸 = Frog"],
+            animalKey: [{"letter": "A", "emoji": "🐜", "animal": "Ant"}, {"letter": "B", "emoji": "🐻", "animal": "Bear"}, {"letter": "E", "emoji": "🐘", "animal": "Elephant"}, {"letter": "F", "emoji": "🐸", "animal": "Frog"}, {"letter": "G", "emoji": "🦒", "animal": "Giraffe"}, {"letter": "I", "emoji": "🦎", "animal": "Iguana"}, {"letter": "L", "emoji": "🦁", "animal": "Lion"}, {"letter": "N", "emoji": "🐦", "animal": "Nightingale"}, {"letter": "O", "emoji": "🐙", "animal": "Octopus"}, {"letter": "P", "emoji": "🐼", "animal": "Panda"}, {"letter": "R", "emoji": "🐰", "animal": "Rabbit"}, {"letter": "S", "emoji": "🐍", "animal": "Snake"}, {"letter": "T", "emoji": "🐯", "animal": "Tiger"}, {"letter": "U", "emoji": "🦄", "animal": "Unicorn"}]
+          },
+          {
+            title: "Future Plate Secret",
+            topic: "Future Farming",
+            prompt: "Crack this final animal-emoji cipher to reveal a big benefit of future farming!",
+            code: "🐍🐵🐜🐰🐯 / 🐸🐜🐰🐵🐍 / 🐦🐘🐘🐶 / 🦁🐘🐍🐍 / 🐺🐜🐯🐘🐰",
+            answer: "SMART FARMS NEED LESS WATER",
+            hints: ["🐦 = Nightingale", "🐸 = Frog", "🐺 = Wolf"],
+            animalKey: [{"letter": "A", "emoji": "🐜", "animal": "Ant"}, {"letter": "D", "emoji": "🐶", "animal": "Dog"}, {"letter": "E", "emoji": "🐘", "animal": "Elephant"}, {"letter": "F", "emoji": "🐸", "animal": "Frog"}, {"letter": "L", "emoji": "🦁", "animal": "Lion"}, {"letter": "M", "emoji": "🐵", "animal": "Monkey"}, {"letter": "N", "emoji": "🐦", "animal": "Nightingale"}, {"letter": "R", "emoji": "🐰", "animal": "Rabbit"}, {"letter": "S", "emoji": "🐍", "animal": "Snake"}, {"letter": "T", "emoji": "🐯", "animal": "Tiger"}, {"letter": "W", "emoji": "🐺", "animal": "Wolf"}]
+          }
         ]
       }
     }
@@ -315,6 +391,9 @@ let synonymScore = 0;
 // Team Quiz state
 let tqState = null;
 let tqTimerInterval = null;
+
+// Secret Message Challenge state
+let smState = null;
 
 function escHtml(str) {
   return String(str)
@@ -445,7 +524,8 @@ function renderMenu() {
     { id: "crossword", icon: "🔠", title: "Future Food Crossword", desc: "Interactive clue-based vocab grid", tag: "Game 1" },
     { id: "wordsearch", icon: "🔎", title: "Word Search", desc: "Find 10 hidden future-food terms", tag: "Game 2" },
     { id: "synonyms", icon: "🔗", title: "Synonym Match", desc: "Fast-paced 4-choice vocab match", tag: "Game 3" },
-    { id: "teamquiz", icon: "🏆", title: "Team Quiz Showdown", desc: "Classroom scoreboard & trivia", tag: "Game 4" }
+    { id: "teamquiz", icon: "🏆", title: "Team Quiz Showdown", desc: "Classroom scoreboard & trivia", tag: "Game 4" },
+    { id: "secretmessage", icon: "🕵️", title: "Secret Message Challenge", desc: "Crack 4 animal-emoji future food codes", tag: "Game 5" }
   ];
 
   appContainer.innerHTML = `
@@ -477,6 +557,7 @@ function renderMenu() {
       else if (act === "wordsearch") startWordSearch();
       else if (act === "synonyms") startSynonymMatch();
       else if (act === "teamquiz") startTeamQuiz();
+      else if (act === "secretmessage") startSecretMessage();
     });
   });
 }
@@ -1616,6 +1697,300 @@ function bindScoreboardEvents() {
       renderTeamQuiz();
     });
   });
+}
+
+/* =========================================================================
+   Game 5: Secret Message Challenge (Animal Emoji Cipher)
+   ========================================================================= */
+
+function startSecretMessage() {
+  const puzzles = currentLevel.activities.secretMessages || [];
+  smState = {
+    puzzles,
+    index: 0,
+    solvedSet: new Set(),
+    bonusAwarded: false,
+    showFullKey: false,
+    inputs: puzzles.map(p =>
+      Array.from(p.answer).map(ch => (ch === " " || ch === "-" ? ch : ""))
+    )
+  };
+  renderSecretMessage();
+}
+
+function renderSecretMessage() {
+  cleanupListeners();
+  const s = smState;
+  const puzzle = s.puzzles[s.index];
+  const userChars = s.inputs[s.index];
+  const isSolved = s.solvedSet.has(s.index);
+  const isFirst = s.index === 0;
+  const isLast = s.index === s.puzzles.length - 1;
+
+  // Build emoji tiles grouped by word with "/" separators
+  const emojiWords = puzzle.code.split(" / ");
+  const answerWords = puzzle.answer.split(" ");
+  let charCursor = 0;
+
+  const wordsHTML = answerWords.map((word, wIdx) => {
+    const emojis = Array.from(emojiWords[wIdx] || "");
+    const tilesHTML = Array.from(word).map((ch, cIdx) => {
+      const globalIdx = charCursor++;
+      const emoji = emojis[cIdx] || "";
+      if (ch === "-") {
+        return `
+          <div style="display:flex; flex-direction:column; align-items:center; gap:5px; width:34px;">
+            <span style="font-size:1.45rem; line-height:1;">${emoji}</span>
+            <div style="width:32px; height:36px; display:flex; align-items:center; justify-content:center; font-weight:800; color:var(--neon-cyan); font-size:1.1rem;">-</div>
+          </div>
+        `;
+      }
+      const val = userChars[globalIdx] || "";
+      return `
+        <div style="display:flex; flex-direction:column; align-items:center; gap:5px; width:40px;">
+          <span style="font-size:1.6rem; line-height:1; filter:drop-shadow(0 2px 4px rgba(0,0,0,0.45));">${emoji}</span>
+          <input
+            class="sm-char-input"
+            type="text"
+            maxlength="1"
+            autocomplete="off"
+            data-gidx="${globalIdx}"
+            value="${escHtml(val)}"
+            ${isSolved ? "disabled" : ""}
+            style="
+              width:36px; height:38px; text-align:center; font-size:1.1rem; font-weight:800;
+              text-transform:uppercase; border-radius:8px; padding:0;
+              background:${isSolved ? "rgba(74,222,128,0.18)" : "rgba(15,23,42,0.85)"};
+              border:2px solid ${isSolved ? "var(--neon-green)" : "rgba(56,189,248,0.45)"};
+              color:${isSolved ? "var(--neon-green)" : "#fff"};
+              outline:none; transition:border-color 0.2s, background 0.2s;
+            "
+          >
+        </div>
+      `;
+    }).join("");
+
+    // Advance cursor past the space separating words
+    if (wIdx < answerWords.length - 1) charCursor++;
+
+    const separator = wIdx < answerWords.length - 1
+      ? `<div style="display:flex; align-items:center; padding:0 4px; font-size:1.5rem; font-weight:800; color:var(--neon-amber); opacity:0.85; user-select:none;">/</div>`
+      : "";
+
+    return `
+      <div style="display:flex; flex-wrap:nowrap; gap:5px; padding:8px 10px; border-radius:12px; background:rgba(30,41,59,0.55); border:1px solid rgba(148,163,184,0.18);">
+        ${tilesHTML}
+      </div>
+      ${separator}
+    `;
+  }).join("");
+
+  const hintsBarHTML = puzzle.hints
+    .map(h => `<span style="padding:4px 10px; border-radius:999px; background:rgba(250,204,21,0.14); border:1px solid rgba(250,204,21,0.45); color:var(--neon-amber); font-weight:700; font-size:0.9rem;">${escHtml(h)}</span>`)
+    .join("");
+
+  const fullKeyHTML = s.showFullKey
+    ? `
+      <div style="margin-top:0.85rem; padding:0.85rem 1rem; border-radius:12px; background:rgba(15,23,42,0.75); border:1px solid rgba(56,189,248,0.3); display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">
+        ${puzzle.animalKey.map(k => `
+          <span style="padding:4px 10px; border-radius:8px; background:rgba(56,189,248,0.12); color:#e2e8f0; font-size:0.88rem; font-weight:600;">
+            ${k.emoji} = <strong style="color:var(--neon-cyan);">${escHtml(k.animal)}</strong>
+          </span>
+        `).join("")}
+      </div>
+    `
+    : "";
+
+  appContainer.innerHTML = `
+    <div class="top-bar-row">
+      <button class="action-btn btn-inline" id="btn-back-hub">← Back to Hub</button>
+      <span class="meta-strip" style="margin:0; color:var(--neon-green);">CRACKED: ${s.solvedSet.size} / ${s.puzzles.length}</span>
+    </div>
+    <div class="reading-container animate-pop">
+      <div class="meta-strip">
+        <span>🕵️ SECRET MESSAGE ${s.index + 1} OF ${s.puzzles.length}</span>
+        <span style="color:var(--neon-cyan);">${escHtml(puzzle.topic.toUpperCase())}</span>
+      </div>
+
+      <h2 style="margin-bottom:0.35rem;">${escHtml(puzzle.title)}</h2>
+      <p style="color:#e2e8f0; margin-top:0; font-size:0.98rem; line-height:1.55;">
+        ${escHtml(puzzle.prompt)}<br>
+        <span style="color:var(--text-muted); font-size:0.9rem;">Clue: Look at each animal’s name. What letter does it start with? Words are separated by “/”.</span>
+      </p>
+
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0.9rem 0 1.1rem 0;">
+        <span style="color:var(--text-muted); font-size:0.86rem; font-weight:700; text-transform:uppercase; letter-spacing:0.04em;">Hint:</span>
+        ${hintsBarHTML}
+        <button class="mini-btn" id="btn-sm-toggle-key" style="margin-left:auto;">
+          ${s.showFullKey ? "Hide Animal Chart" : "🐾 Show Animal Chart"}
+        </button>
+      </div>
+      ${fullKeyHTML}
+
+      <div style="margin:1.1rem 0; padding:0.75rem 1rem; border-radius:12px; background:rgba(15,23,42,0.55); border:1px dashed rgba(148,163,184,0.28); text-align:center; font-size:1.35rem; letter-spacing:0.06em; line-height:1.7;">
+        ${escHtml(puzzle.code)}
+      </div>
+
+      <div id="sm-tiles-wrap" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:10px 6px; margin:1.25rem 0;">
+        ${wordsHTML}
+      </div>
+
+      <div id="sm-feedback">
+        ${isSolved ? `<div class="inline-feedback ok">🎉 Code Cracked! "${escHtml(puzzle.answer)}"</div>` : ""}
+      </div>
+
+      <div class="toolbar-row" style="justify-content:center;">
+        <button class="action-btn btn-inline btn-correct" id="btn-sm-check" ${isSolved ? "disabled" : ""}>✓ Check Code</button>
+        <button class="action-btn btn-inline btn-accent" id="btn-sm-hint" ${isSolved ? "disabled" : ""}>💡 Reveal 1 Letter</button>
+        <button class="action-btn btn-inline" id="btn-sm-clear" ${isSolved ? "disabled" : ""}>↺ Clear</button>
+      </div>
+
+      <div class="nav-buttons">
+        <button class="action-btn" id="btn-sm-prev" style="width:48%;" ${isFirst ? "disabled" : ""}>← Previous Message</button>
+        <button class="action-btn" id="btn-sm-next" style="width:48%;">${isLast ? "Back to Hub →" : "Next Message →"}</button>
+      </div>
+    </div>
+  `;
+
+  document.getElementById("btn-back-hub").addEventListener("click", renderMenu);
+  document.getElementById("btn-sm-toggle-key").addEventListener("click", () => {
+    s.showFullKey = !s.showFullKey;
+    renderSecretMessage();
+  });
+  document.getElementById("btn-sm-check").addEventListener("click", checkSecretMessage);
+  document.getElementById("btn-sm-hint").addEventListener("click", revealSecretMessageLetter);
+  document.getElementById("btn-sm-clear").addEventListener("click", () => {
+    s.inputs[s.index] = Array.from(puzzle.answer).map(ch => (ch === " " || ch === "-" ? ch : ""));
+    renderSecretMessage();
+  });
+  document.getElementById("btn-sm-prev").addEventListener("click", () => {
+    if (s.index > 0) {
+      s.index--;
+      s.showFullKey = false;
+      renderSecretMessage();
+    }
+  });
+  document.getElementById("btn-sm-next").addEventListener("click", () => {
+    if (isLast) {
+      renderMenu();
+    } else {
+      s.index++;
+      s.showFullKey = false;
+      renderSecretMessage();
+    }
+  });
+
+  // Wire up interactive letter boxes with auto-advance and backspace navigation
+  const inputs = Array.from(appContainer.querySelectorAll(".sm-char-input"));
+  inputs.forEach((inp, pos) => {
+    const gidx = parseInt(inp.dataset.gidx, 10);
+
+    inp.addEventListener("input", () => {
+      const clean = inp.value.replace(/[^a-zA-Z]/g, "").toUpperCase().slice(-1);
+      inp.value = clean;
+      s.inputs[s.index][gidx] = clean;
+      inp.style.borderColor = "rgba(56,189,248,0.45)";
+      inp.style.color = "#fff";
+      if (clean && pos + 1 < inputs.length) {
+        inputs[pos + 1].focus();
+      }
+    });
+
+    inp.addEventListener("keydown", (e) => {
+      if (e.key === "Backspace" && !inp.value && pos > 0) {
+        inputs[pos - 1].focus();
+      } else if (e.key === "ArrowLeft" && pos > 0) {
+        e.preventDefault();
+        inputs[pos - 1].focus();
+      } else if (e.key === "ArrowRight" && pos + 1 < inputs.length) {
+        e.preventDefault();
+        inputs[pos + 1].focus();
+      } else if (e.key === "Enter") {
+        checkSecretMessage();
+      }
+    });
+  });
+}
+
+function checkSecretMessage() {
+  const s = smState;
+  const puzzle = s.puzzles[s.index];
+  const expected = puzzle.answer.toUpperCase();
+  const userChars = s.inputs[s.index];
+  const inputs = appContainer.querySelectorAll(".sm-char-input");
+
+  let totalLetters = 0;
+  let correctLetters = 0;
+
+  inputs.forEach(inp => {
+    const gidx = parseInt(inp.dataset.gidx, 10);
+    const actual = (userChars[gidx] || "").toUpperCase();
+    const target = expected[gidx];
+    totalLetters++;
+    if (actual === target) {
+      correctLetters++;
+      inp.style.borderColor = "var(--neon-green)";
+      inp.style.color = "var(--neon-green)";
+      inp.style.background = "rgba(74,222,128,0.16)";
+    } else if (actual) {
+      inp.style.borderColor = "var(--neon-red)";
+      inp.style.color = "var(--neon-red)";
+      inp.style.background = "rgba(248,113,113,0.14)";
+    } else {
+      inp.style.borderColor = "rgba(250,204,21,0.55)";
+    }
+  });
+
+  const fb = document.getElementById("sm-feedback");
+  if (correctLetters === totalLetters) {
+    if (!s.solvedSet.has(s.index)) {
+      s.solvedSet.add(s.index);
+      updateXP(25);
+      if (s.solvedSet.size === s.puzzles.length && !s.bonusAwarded) {
+        s.bonusAwarded = true;
+        updateXP(40);
+        showToast("All 4 Secret Messages Cracked! +40 Bio Points Bonus!", "success");
+      } else {
+        showToast("Secret Message Cracked! +25 Bio Points", "success");
+      }
+    }
+    renderSecretMessage();
+  } else {
+    if (fb) {
+      fb.innerHTML = `<div class="inline-feedback bad">✗ ${correctLetters} / ${totalLetters} letters correct — green letters are right, red letters need another look!</div>`;
+    }
+    showToast(`${correctLetters} / ${totalLetters} letters correct.`, "error");
+  }
+}
+
+function revealSecretMessageLetter() {
+  const s = smState;
+  const puzzle = s.puzzles[s.index];
+  const expected = puzzle.answer.toUpperCase();
+  const userChars = s.inputs[s.index];
+
+  let targetIdx = -1;
+  for (let i = 0; i < expected.length; i++) {
+    if (expected[i] !== " " && expected[i] !== "-" && (userChars[i] || "").toUpperCase() !== expected[i]) {
+      targetIdx = i;
+      break;
+    }
+  }
+
+  if (targetIdx === -1) {
+    checkSecretMessage();
+    return;
+  }
+
+  userChars[targetIdx] = expected[targetIdx];
+  const inp = appContainer.querySelector(`.sm-char-input[data-gidx="${targetIdx}"]`);
+  if (inp) {
+    inp.value = expected[targetIdx];
+    inp.style.borderColor = "var(--neon-green)";
+    inp.style.color = "var(--neon-green)";
+    inp.style.background = "rgba(74,222,128,0.16)";
+  }
+  showToast(`Revealed letter "${expected[targetIdx]}"!`, "info");
 }
 
 /* =========================================================================
