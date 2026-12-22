@@ -15,48 +15,50 @@ const courseData = {
       reading: [
         {
           section: "A Growing World",
-          text: "What did you eat for lunch today? Maybe you had a bowl of rice with pork, a chicken bento box, or a plate of noodles. Food is a big part of our daily lives. However, the world's population—the total number of people living on Earth—is growing fast. By the year 2050, there could be almost 10 billion people on our planet. Feeding everyone will not be easy. Traditional farming needs huge amounts of water, energy, and farmland. In crowded places like Taiwan, flat land for farming is already limited. Raising millions of cows and pigs also hurts the environment. Because of this, scientists and farmers are asking an important question: what will we eat in the future?"
+          text: "Every day, billions of people sit down to eat breakfast, lunch, and dinner. Food is one of our most basic needs. We all need it to stay alive and healthy. Today, there are more than 8.3 billion people living on Earth, and that number is still growing. By the year 2050, scientists believe there could be almost 10 billion people on our planet.\n\nThis brings us to a very big question: how will we feed everyone? Traditional farming has helped humans for thousands of years. However, our planet is not getting any bigger. If we want to have enough food for the future, we may need to think about new and creative ways to grow what we eat."
         },
         {
-          section: "Farming Up, Not Out — Vertical Farming",
-          text: "One exciting answer is vertical farming. Instead of planting crops across wide open fields, farmers grow food upward in tall, stacked shelves—almost like a skyscraper for plants! These farms are built indoors, sometimes inside old warehouses or even near city MRT stations. Special LED lights replace the sun, and computers control the water and temperature. Vertical farms use up to 90 percent less water and fewer resources than outdoor farms. Because the plants grow right inside the city, vegetables like lettuce and strawberries arrive at supermarkets fresh, clean, and safe from typhoons."
+          section: "The Problem with Farming Today",
+          text: "To understand why we need new ideas, we first need to look at how we make food now. Growing crops and raising animals takes a huge amount of land and fresh water. Raising animals like cows for meat also uses a lot of energy and creates gases that can harm the environment.\n\nUnfortunately, the weather is also changing. Hotter temperatures, floods, and dry land make it harder for farmers to grow food outdoors. Because of these problems, scientists and farmers around the world are looking for smarter ways to produce food using less land and less water."
         },
         {
-          section: "Meat Without the Farm — Lab-Grown Protein",
-          text: "Many people love eating beef, pork, and chicken because meat is full of protein, which helps our muscles grow strong. What if we could eat real meat without raising or hurting any animals? That is the idea behind lab-grown meat. Scientists take a few tiny cells from a healthy animal and place them in a clean laboratory. They feed the cells warm water, vitamins, and minerals until the cells multiply and grow into real meat! This new method uses much less land and creates far less pollution than regular cattle farms. Today, lab-grown chicken is already served in a few restaurants in Singapore and the United States."
+          section: "Farming Up, Not Out – Vertical Farming",
+          text: "One exciting idea is called “vertical farming.” Normally, farms spread out across wide, flat fields. In a vertical farm, plants are grown indoors in tall layers, stacked up like shelves in a big building.\n\nBecause vertical farms are inside, farmers can control the light, temperature, and water. They do not have to worry about typhoons, insects, or bad weather. Even better, vertical farms can use much less water than normal farms, and they can be built right inside big cities. That means fresh vegetables do not have to travel far on trucks to reach your local supermarket."
         },
         {
-          section: "Crunchy Snacks? Eating Insects",
-          text: "Another surprising food of the future has actually been eaten for thousands of years: insects! The practice of eating insects is called entomophagy (\"en-tuh-MOF-uh-jee\"). Around two billion people worldwide already eat bugs such as crickets, grasshoppers, and mealworms—you may even have seen fried insects at night markets in Thailand or Southeast Asia. Insects are packed with protein, iron, and healthy nutrients. Raising crickets needs only a tiny fraction of the food, water, and space that cows need. Today, some companies even grind crickets into powder to make protein bars, chips, and pasta!"
+          section: "Meat Without Animals “Lab-Grown Protein”",
+          text: "Many people love eating burgers, steak, and fried chicken. But what if we could eat real meat without raising and killing animals? This is the idea behind “lab-grown meat,” which is also called lab-grown protein.\n\nHow does it work? Scientists take a small group of cells from a healthy animal, like a cow or a chicken. Cells are the tiny building blocks that make up all living things. Scientists place these cells in a warm, clean tank and give them the nutrients they need to grow. Over time, the cells multiply and turn into real meat.\n\nThis might sound like something from a science-fiction movie, but it is already real! Countries such as Singapore, the United States, Israel, and Australia have already approved some lab-grown meat products. Right now, lab-grown meat is still expensive and hard to find in normal stores. However, as technology improves, it could become cheaper and more common in the future."
         },
         {
-          section: "Would You Try It?",
-          text: "Even if future foods are healthy and good for the planet, getting people to try them is a big challenge. Many people feel nervous about the texture—how a food feels in your mouth—or simply think eating bugs sounds strange. Yet food tastes change over time. Long ago, raw fish like sushi seemed unusual to many Westerners, and now it is famous around the world! Being curious and open-minded helps us discover new foods. When insects are baked into crispy snacks or lab-grown burgers are grilled with tasty sauces, many people say they taste surprisingly delicious."
+          section: "Bugs on the Menu – Entomophagy",
+          text: "Another surprising food of the future is insects. The scientific word for eating insects is “entomophagy.” If that sounds strange to you, you might be surprised to learn that it is actually very common around the world. People in many parts of Asia, Africa, and Latin America already eat more than 1,900 different kinds of insects.\n\nWhy do scientists think insects are a great food? First, insects like crickets and mealworms are full of protein, vitamins, and healthy fats. Second, raising insects is much better for the environment. Insects need far less food, water, and space than cows or pigs.\n\nOf course, many people do not want to see a whole bug on their dinner plate. To solve this problem, some food companies grind dried insects into a fine powder. This powder can be mixed into pasta, bread, cookies, or energy bars. You might not even notice you are eating insects!"
+        },
+        {
+          section: "Would You Eat It?",
+          text: "Even if these foods are healthy and good for the Earth, getting people to try them is not always easy. For many of us, the idea of eating a cricket or meat from a lab feels strange. We are used to eating the same foods our families have always eaten.\n\nHowever, people’s tastes can change over time. Many years ago, people in some Western countries thought eating raw fish was strange. Today, sushi is one of the most popular foods in the world! Maybe one day, a cricket protein bar or a lab-grown chicken nugget will feel just as normal."
         },
         {
           section: "Our Future Plate",
-          text: "In the future, our dinner plates will probably look a little different. We will not suddenly stop eating our favorite traditional dishes, but we will add smarter, more sustainable foods that protect Earth for the next generation. From skyscraper lettuce and lab-grown chicken nuggets to cricket-flour cookies, science is giving us creative new ways to feed the world. The next time you sit down for a meal, think about where your food came from—and ask yourself which future food you would be brave enough to try first!"
+          text: "We will not stop eating traditional fruits, vegetables, and meat anytime soon. Still, as the world’s population grows, we will need more than one way to feed everyone. Vertical farming, lab-grown protein, and entomophagy are all possible pieces of the puzzle.\n\nNext time you sit down for dinner, take a look at your plate and think about where your food came from. The food of the future might look a little different from what we eat today, and staying curious is the first step to discovering it. Would you be brave enough to take the first bite?"
         }
       ],
       vocabulary: [
-        { word: "population", pos: "n.", definition: "The total number of people living in a place or on Earth.", chinese: "人口", icon: "🌍", example_en: "The world's population is growing fast.", example_zh: "世界的人口正在快速成長。" },
-        { word: "traditional", pos: "adj.", definition: "Following old or usual ways of doing things.", chinese: "傳統的", icon: "🏮", example_en: "Traditional farming needs huge amounts of water and land.", example_zh: "傳統農業需要大量的水和土地。" },
-        { word: "farmland", pos: "n.", definition: "Land used for growing crops or raising animals.", chinese: "農地", icon: "🌾", example_en: "In Taiwan, flat farmland is limited.", example_zh: "在台灣，平坦的農地十分有限。" },
-        { word: "environment", pos: "n.", definition: "The natural world around us, including air, water, and land.", chinese: "環境", icon: "🌿", example_en: "Raising millions of cows can hurt the environment.", example_zh: "飼養數百萬頭牛可能會傷害環境。" },
-        { word: "vertical", pos: "adj.", definition: "Going straight up and down, like a tall building.", chinese: "垂直的", icon: "🏢", example_en: "Vertical farming grows crops on tall, stacked shelves.", example_zh: "垂直農業在層層堆疊的高架上種植作物。" },
-        { word: "indoors", pos: "adv.", definition: "Inside a building rather than outside.", chinese: "在室內", icon: "🏠", example_en: "Vertical farms are built indoors under LED lights.", example_zh: "垂直農場建在室內的LED燈光下。" },
-        { word: "resources", pos: "n. pl.", definition: "Useful supplies such as water, land, and energy.", chinese: "資源", icon: "💧", example_en: "Vertical farms use fewer resources than outdoor farms.", example_zh: "垂直農場比戶外農場使用更少的資源。" },
-        { word: "fresh", pos: "adj.", definition: "Newly picked or made; not old or stale.", chinese: "新鮮的", icon: "🍓", example_en: "Vegetables from city farms arrive fresh at supermarkets.", example_zh: "來自城市農場的蔬菜送達超市時依然新鮮。" },
-        { word: "protein", pos: "n.", definition: "A substance in food that helps build strong muscles.", chinese: "蛋白質", icon: "💪", example_en: "Meat, beans, and insects are all rich in protein.", example_zh: "肉類、豆類和昆蟲都富含蛋白質。" },
-        { word: "cells", pos: "n. pl.", definition: "The tiny building blocks that make up all living things.", chinese: "細胞", icon: "🔬", example_en: "Scientists grow real meat from a few animal cells.", example_zh: "科學家利用少量動物細胞培育出真正的肉。" },
-        { word: "laboratory", pos: "n.", definition: "A clean room equipped for scientific research and experiments.", chinese: "實驗室", icon: "🧪", example_en: "Lab-grown meat is developed inside a clean laboratory.", example_zh: "實驗室培育肉是在乾淨的實驗室中研發的。" },
-        { word: "pollution", pos: "n.", definition: "Harmful waste or gases that make air, water, or land dirty.", chinese: "汙染", icon: "🏭", example_en: "New food methods create far less pollution.", example_zh: "新的食物生產方式造成的汙染少得多。" },
-        { word: "insects", pos: "n. pl.", definition: "Small six-legged creatures such as crickets and grasshoppers.", chinese: "昆蟲", icon: "🦗", example_en: "Around two billion people already eat insects.", example_zh: "全球約有二十億人已經在吃昆蟲。" },
-        { word: "entomophagy", pos: "n.", definition: "The practice of eating insects as food.", chinese: "食蟲習俗", icon: "🍽️", example_en: "Entomophagy has been practiced for thousands of years.", example_zh: "食蟲習俗已經流傳了數千年。" },
-        { word: "nutrients", pos: "n. pl.", definition: "Healthy substances in food that your body needs to grow.", chinese: "營養素", icon: "🥗", example_en: "Insects are packed with iron and healthy nutrients.", example_zh: "昆蟲富含鐵質與健康的營養素。" },
-        { word: "texture", pos: "n.", definition: "The way food or an object feels when you touch or chew it.", chinese: "口感／質地", icon: "😋", example_en: "Some people worry about the crunchy texture of bugs.", example_zh: "有些人會擔心昆蟲酥脆的口感。" },
-        { word: "curious", pos: "adj.", definition: "Eager to learn about or try something new.", chinese: "好奇的", icon: "🔍", example_en: "Being curious helps us discover new foods.", example_zh: "保持好奇心能幫助我們發掘新食物。" },
-        { word: "sustainable", pos: "adj.", definition: "Able to continue for a long time without harming nature.", chinese: "永續的", icon: "♻️", example_en: "Future diets will include more sustainable foods.", example_zh: "未來的飲食將會包含更多永續食物。" }
+        { word: "vertical farming", pos: "n.", definition: "Growing plants indoors in tall stacked layers instead of wide fields.", chinese: "垂直農業", icon: "🏢", example_en: "Vertical farming allows cities to grow fresh vegetables indoors.", example_zh: "垂直農業讓城市能在室內種植新鮮蔬菜。" },
+        { word: "entomophagy", pos: "n.", definition: "The practice of eating insects as food.", chinese: "食蟲(昆蟲食用)", icon: "🦗", example_en: "Entomophagy is already common in many parts of Asia and Africa.", example_zh: "食蟲習俗在亞洲與非洲許多地區已經很常見。" },
+        { word: "lab-grown meat", pos: "n.", definition: "Real meat made from animal cells grown in a laboratory.", chinese: "培養肉", icon: "🧪", example_en: "Lab-grown meat could become cheaper as technology improves.", example_zh: "隨著科技進步，培養肉可能會變得更便宜。" },
+        { word: "protein", pos: "n.", definition: "A nutrient in food that helps the body grow and stay strong.", chinese: "蛋白質", icon: "💪", example_en: "Insects like crickets are full of protein and vitamins.", example_zh: "像蟋蟀這樣的昆蟲富含蛋白質與維生素。" },
+        { word: "cell", pos: "n.", definition: "A tiny building block that makes up all living things.", chinese: "細胞", icon: "🔬", example_en: "Scientists take a small group of cells from a healthy animal.", example_zh: "科學家從健康的動物身上取出一小群細胞。" },
+        { word: "nutrient", pos: "n.", definition: "A substance that living things need to grow and stay healthy.", chinese: "營養素", icon: "🥗", example_en: "Scientists give the cells the nutrients they need to grow.", example_zh: "科學家提供細胞生長所需的營養素。" },
+        { word: "multiply", pos: "v.", definition: "To increase in number by producing more of the same thing.", chinese: "繁殖；增加", icon: "✖️", example_en: "Over time, the cells multiply and turn into real meat.", example_zh: "隨著時間推移，這些細胞會繁殖並變成真正的肉。" },
+        { word: "traditional", pos: "adj.", definition: "Done in the same way for a long time.", chinese: "傳統的", icon: "🏮", example_en: "Traditional farming has helped humans for thousands of years.", example_zh: "傳統農業已經幫助人類數千年了。" },
+        { word: "crop", pos: "n.", definition: "A plant grown on a farm for food.", chinese: "農作物", icon: "🌾", example_en: "Growing crops takes a huge amount of land and fresh water.", example_zh: "種植農作物需要大量的土地與淡水。" },
+        { word: "environment", pos: "n.", definition: "The natural world, including air, water, land, and living things.", chinese: "環境", icon: "🌿", example_en: "Raising insects is much better for the environment than raising cows.", example_zh: "飼養昆蟲比飼養牛隻對環境友善得多。" },
+        { word: "typhoon", pos: "n.", definition: "A very strong storm with heavy rain and wind.", chinese: "颱風", icon: "🌀", example_en: "Indoor farmers do not have to worry about typhoons or bad weather.", example_zh: "室內農夫不必擔心颱風或惡劣天氣。" },
+        { word: "approve", pos: "v.", definition: "To officially say that something is acceptable or allowed.", chinese: "批准", icon: "✅", example_en: "Several countries have already approved lab-grown meat products.", example_zh: "已有數個國家批准了培養肉產品。" },
+        { word: "grind", pos: "v.", definition: "To crush something into very small pieces or powder.", chinese: "磨碎", icon: "🥣", example_en: "Some food companies grind dried insects into a fine powder.", example_zh: "一些食品公司將乾燥的昆蟲磨碎成細粉。" },
+        { word: "population", pos: "n.", definition: "The total number of people living in a place.", chinese: "人口", icon: "🌍", example_en: "As the world's population grows, we need new ways to feed everyone.", example_zh: "隨著世界人口成長，我們需要新方法來養活所有人。" },
+        { word: "curious", pos: "adj.", definition: "Wanting to learn or know more about something.", chinese: "好奇的", icon: "🔍", example_en: "Staying curious is the first step to discovering future foods.", example_zh: "保持好奇心是探索未來食物的第一步。" },
+        { word: "stack", pos: "v.", definition: "To put things on top of each other in layers.", chinese: "堆疊", icon: "📚", example_en: "In a vertical farm, plants are stacked up like shelves in a building.", example_zh: "在垂直農場中，植物像大樓裡的架子一樣層層堆疊。" }
       ],
       questions: [
         { type: "mc", q: "1. By the year 2050, about how many people could be living on Earth?", options: ["2 billion", "5 billion", "10 billion", "20 billion"], answer: 2 },
@@ -114,49 +116,51 @@ const courseData = {
       description: "Examine how vertical agriculture, cultivated meat, and edible insects address climate change and global food security.",
       reading: [
         {
-          section: "Feeding Billions in a Changing World",
-          text: "Think about your favorite meal—perhaps beef noodle soup, crispy fried chicken, or a juicy burger. Now imagine trying to serve meals like that to nearly 10 billion people every single day. As the global population continues to rise, our current food system is under serious pressure. Raising livestock such as cattle, pigs, and chickens already uses most of the world's agricultural land and enormous amounts of fresh water. At the same time, climate change is bringing hotter summers, stronger typhoons, and unpredictable droughts that make outdoor farming harder. To feed humanity without damaging our planet, scientists and chefs are searching for alternative ways to produce food."
+          section: "A Growing World",
+          text: "Every day, billions of people around the globe sit down to eat breakfast, lunch, and dinner. Food is one of our most essential needs, providing the energy we require to survive and stay healthy. Today, there are more than 8.3 billion people living on Earth, and the global population continues to rise rapidly. By the year 2050, scientists estimate that our planet could be home to nearly 10 billion people.\n\nThis rapid growth raises an urgent question: how will we feed everyone? Traditional agriculture has supported human civilization for thousands of years. However, the amount of available land on Earth is not increasing. If we want to guarantee enough food for future generations, we will need to develop more sustainable and innovative ways to produce what we eat."
         },
         {
-          section: "Skyscraper Farms — Vertical Farming",
-          text: "One promising solution is vertical farming—growing crops in stacked indoor layers inside high-tech buildings. Rather than relying on sunshine and soil, vertical farms use energy-saving LED lights and nutrient-rich water mist to feed plant roots directly. This system is remarkably efficient, using up to 95 percent less water than conventional fields while producing food 365 days a year. Because crops grow in sealed, climate-controlled rooms, farmers do not need chemical pesticides to fight off pests or diseases. For densely populated urban areas like Taipei, Tokyo, and Singapore, vertical farms turn empty city spaces into reliable, typhoon-proof sources of fresh produce right next door to consumers."
+          section: "The Problem with Farming Today",
+          text: "To understand why new solutions are necessary, we must first examine how our food is currently produced. Growing crops and raising livestock such as cows, pigs, and chickens—require massive amounts of land and fresh water. In addition, raising cattle for beef consumes a great deal of energy and releases greenhouse gases that contribute to climate change.\n\nUnfortunately, extreme weather is also making traditional farming more difficult. Rising temperatures, severe floods, and long droughts can easily destroy outdoor crops. Because of these growing challenges, scientists and farmers worldwide are searching for smarter methods to produce nutritious food while using fewer natural resources."
         },
         {
-          section: "Growing Meat in a Lab",
-          text: "For people who do not want to give up meat, researchers are developing lab-grown meat—also known as cultivated meat. Unlike plant-based veggie burgers made from soy or peas, cultivated meat is genuine animal meat grown directly from real animal cells inside stainless-steel bioreactors. Scientists feed the cells amino acids, sugars, and vitamins so they naturally develop into muscle tissue rich in protein. Producing meat this way could dramatically cut land use, reduce animal suffering, and lower the greenhouse gases that trap heat in Earth's atmosphere. Although cultivated meat is still expensive to make at large scale, prices are steadily falling as technology improves."
+          section: "Farming Up, Not Out ‘Vertical Farming’",
+          text: "One promising solution is known as “vertical farming.” While conventional farms spread out across wide, flat fields, vertical farms grow plants indoors in tall, stacked layers much like books on a giant shelf inside a warehouse or skyscraper.\n\nBecause these farms operate in a controlled environment, farmers can carefully adjust the light, temperature, and water to help plants grow faster. They do not have to worry about typhoons, droughts, or harmful insects, which also means they rarely need chemical pesticides. Even better, vertical farms use significantly less water than outdoor farms and can be built right inside major cities. As a result, fresh vegetables do not need to travel long distances by truck, reducing pollution and keeping food fresher."
         },
         {
-          section: "Entomophagy — Insects on the Menu",
-          text: "While lab-grown meat sounds futuristic, another eco-friendly protein source is ancient: entomophagy, the practice of eating insects. More than 2,000 edible insect species—including crickets, mealworms, and bamboo worms—are already part of traditional diets for roughly two billion people across Asia, Africa, and Latin America. Gram for gram, crickets offer as much protein as beef along with essential nutrients like iron, zinc, and vitamin B12, while requiring a tiny fraction of the feed, water, and space. Because insects multiply rapidly and produce almost no methane, experts view them as one of the most sustainable foods on Earth."
+          section: "Meat Without Animals ‘Lab-Grown Protein’",
+          text: "Many people enjoy eating burgers, steak, and fried chicken. But what if we could eat real meat without raising and slaughtering animals? This is the concept behind “lab-grown meat,” also referred to as cultured meat or lab-grown protein.\n\nHow does the process work? Scientists begin by taking a tiny sample of cells from a healthy animal, such as a cow or a chicken. Cells are the microscopic building blocks that form all living organisms. Researchers place these cells in a warm, sterile tank and feed them the nutrients they need to survive. Over time, the cells multiply and develop into real muscle tissue just like traditional meat.\n\nAlthough this may sound like something from a science-fiction film, it is already becoming a reality. Countries including Singapore, the United States, Israel, and Australia have already approved certain lab-grown meat products for sale. At the moment, lab-grown meat remains expensive and difficult to find in everyday supermarkets. However, as technology advances, it could become much more affordable and widely available."
         },
         {
-          section: "The Challenge of Taste and Culture",
-          text: "If vertical greens, lab-grown burgers, and cricket protein bars are so smart for the planet, why aren't they already at every convenience store? The biggest barrier is often psychology, not science. People have strong cultural habits around food, and unfamiliar ingredients can trigger hesitation about flavor or texture. However, food culture is constantly evolving—foods once considered unusual or \"poor people's food,\" like lobster and sushi, eventually became mainstream favorites worldwide. Today, food innovation focuses on making future foods familiar and delicious, such as blending cricket powder into chocolate cookies or crafting lab-grown dumplings that taste just like home."
+          section: "Bugs on the Menu ‘Entomophagy’",
+          text: "Another surprising alternative for the future is insects. The scientific term for eating insects is “entomophagy.” While this idea might seem unusual to some people, it is actually a common practice worldwide. In many parts of Asia, Africa, and Latin America, people already consume more than 1,900 different species of edible insects.\n\nWhy do experts consider insects a smart food choice? First, insects such as crickets and mealworms are packed with protein, vitamins, and healthy fats. Second, farming insects is far more eco-friendly than raising traditional livestock. Insects require much less feed, water, and space to produce the same amount of protein as cows or pigs.\n\nOf course, many consumers are still hesitant to see a whole bug on their dinner plate. To overcome this challenge, food companies often grind dried insects into a fine powder. This protein-rich flour can be blended into pasta, bread, cookies, or energy bars, allowing people to enjoy the nutritional benefits without even noticing the insects."
         },
         {
-          section: "Rethinking What Is on Our Plate",
-          text: "The food of the future is not about erasing beloved local dishes or forcing everyone to eat bugs overnight. Instead, it is about expanding our menu so that human diets and nature can thrive together. Vertical farms can bring ultra-fresh greens into crowded cities, cultivated meat can satisfy meat lovers with a smaller environmental footprint, and edible insects can offer high-efficiency nutrition. As young global citizens, staying curious and informed allows us to shape a healthier planet—one meal at a time."
+          section: "Would You Eat It?",
+          text: "Even when new foods are nutritious and good for the planet, convincing people to try them is not always easy. For many of us, the thought of eating crickets or meat grown in a laboratory feels uncomfortable. Our food choices are deeply connected to our culture, habits, and the meals we grew up eating.\n\nStill, people’s attitudes toward food can change gradually over time. Decades ago, many people in Western countries were hesitant to try raw fish. Today, sushi is one of the most popular dishes around the world! Perhaps in the near future, a cricket protein bar or a lab-grown chicken nugget will seem completely ordinary."
+        },
+        {
+          section: "Our Future Plate",
+          text: "We are not going to replace traditional fruits, vegetables, and meat overnight. However, as the global population expands, relying on only one method of food production will not be enough. Vertical farming, lab-grown protein, and entomophagy each offer valuable pieces of the solution.\n\nNext time you sit down for a meal, take a moment to think about where your food came from and what resources were used to produce it. The food of the future may look quite different from what is on our plates today, and staying open-minded is the first step toward exploring it. Would you be willing to take the first bite?"
         }
       ],
       vocabulary: [
-        { word: "population", pos: "n.", definition: "The total number of people living in a region or the world.", chinese: "人口", icon: "🌍", example_en: "The global population is expected to reach nearly 10 billion.", example_zh: "全球人口預計將達到近一百億。" },
-        { word: "livestock", pos: "n.", definition: "Farm animals such as cows, pigs, and chickens raised for food.", chinese: "牲畜／家畜", icon: "🐄", example_en: "Raising livestock uses most of the world's agricultural land.", example_zh: "飼養牲畜占用了全球大部分的農業用地。" },
-        { word: "climate change", pos: "n.", definition: "Long-term shifts in global temperatures and weather patterns.", chinese: "氣候變遷", icon: "🌡️", example_en: "Climate change brings hotter summers and stronger typhoons.", example_zh: "氣候變遷帶來更炎熱的夏天與更強烈的颱風。" },
-        { word: "alternative", pos: "adj.", definition: "Offering a different choice or substitute for the usual option.", chinese: "替代的", icon: "🔀", example_en: "Scientists are developing alternative ways to produce food.", example_zh: "科學家正在開發替代的食物生產方式。" },
-        { word: "vertical", pos: "adj.", definition: "Arranged upward in stacked levels rather than spread horizontally.", chinese: "垂直的", icon: "🏢", example_en: "Vertical farming grows crops in stacked indoor layers.", example_zh: "垂直農業在室內的堆疊層架中種植作物。" },
-        { word: "efficient", pos: "adj.", definition: "Producing good results without wasting time, water, or energy.", chinese: "高效率的", icon: "⚡", example_en: "Indoor farms are remarkably efficient with water.", example_zh: "室內農場的用水效率非常高。" },
-        { word: "pesticides", pos: "n. pl.", definition: "Chemicals sprayed on crops to kill harmful insects or plant diseases.", chinese: "農藥／殺蟲劑", icon: "🚫", example_en: "Sealed vertical farms do not need chemical pesticides.", example_zh: "密閉的垂直農場不需要化學農藥。" },
-        { word: "urban", pos: "adj.", definition: "Relating to a city or densely populated town.", chinese: "都市的", icon: "🏙️", example_en: "Urban areas like Taipei benefit from indoor city farms.", example_zh: "像台北這樣的都市地區能受惠於室內城市農場。" },
-        { word: "cultivated", pos: "adj.", definition: "Grown or developed carefully in a controlled setting (such as a lab).", chinese: "培育的", icon: "🧫", example_en: "Cultivated meat is real animal meat grown from cells.", example_zh: "培育肉是利用細胞生長而成的真正動物肉。" },
-        { word: "protein", pos: "n.", definition: "An essential nutrient needed for repairing and building body tissues.", chinese: "蛋白質", icon: "💪", example_en: "Crickets offer as much protein per gram as beef.", example_zh: "每克蟋蟀所含的蛋白質與牛肉相當。" },
-        { word: "greenhouse gases", pos: "n. pl.", definition: "Gases like carbon dioxide and methane that trap heat in the atmosphere.", chinese: "溫室氣體", icon: "☁️", example_en: "Cultivated meat could greatly reduce greenhouse gases.", example_zh: "培育肉有望大幅減少溫室氣體排放。" },
-        { word: "entomophagy", pos: "n.", definition: "The human practice of consuming insects as part of a diet.", chinese: "食蟲習俗", icon: "🦗", example_en: "Entomophagy is already common across parts of Asia and Africa.", example_zh: "食蟲習俗在亞洲與非洲部分地區已十分常見。" },
-        { word: "edible", pos: "adj.", definition: "Safe and suitable to be eaten.", chinese: "可食用的", icon: "🍴", example_en: "More than 2,000 edible insect species exist worldwide.", example_zh: "全球有超過兩千種可食用的昆蟲。" },
-        { word: "nutrients", pos: "n. pl.", definition: "Vital substances in food that support growth and health.", chinese: "營養素", icon: "🥗", example_en: "Insects contain key nutrients such as iron and vitamin B12.", example_zh: "昆蟲含有鐵與維生素B12等關鍵營養素。" },
-        { word: "sustainable", pos: "adj.", definition: "Environmentally responsible and able to last without depleting Earth.", chinese: "永續的", icon: "♻️", example_en: "Experts consider insects one of the most sustainable foods.", example_zh: "專家認為昆蟲是最具永續性的食物之一。" },
-        { word: "texture", pos: "n.", definition: "The physical feel or consistency of food in the mouth.", chinese: "口感／質地", icon: "😋", example_en: "Unfamiliar flavors or texture can make diners hesitate.", example_zh: "不熟悉的味道或口感可能會讓食客卻步。" },
-        { word: "mainstream", pos: "adj.", definition: "Widely accepted and popular among most people.", chinese: "主流的", icon: "⭐", example_en: "Sushi eventually became a mainstream favorite worldwide.", example_zh: "壽司最終成為全球廣受歡迎的主流美食。" },
-        { word: "innovation", pos: "n.", definition: "A creative new idea, method, or product.", chinese: "創新", icon: "💡", example_en: "Food innovation helps make sustainable meals delicious.", example_zh: "食品創新有助於讓永續餐點變得美味可口。" }
+        { word: "sustainable", pos: "adj.", definition: "Able to continue for a long time without harming the environment.", chinese: "可持續的；永續的", icon: "♻️", example_en: "We need to develop more sustainable ways to produce what we eat.", example_zh: "我們需要開發更具永續性的食物生產方式。" },
+        { word: "livestock", pos: "n.", definition: "Farm animals such as cows, pigs, and chickens.", chinese: "家畜；牲畜", icon: "🐄", example_en: "Raising livestock requires massive amounts of land and fresh water.", example_zh: "飼養家畜需要大量的土地與淡水。" },
+        { word: "greenhouse gas", pos: "n.", definition: "A gas in the air that traps heat and warms the Earth.", chinese: "溫室氣體", icon: "☁️", example_en: "Raising cattle releases greenhouse gases that contribute to climate change.", example_zh: "飼養牛隻會排放導致氣候變遷的溫室氣體。" },
+        { word: "drought", pos: "n.", definition: "A long period of time with very little or no rain.", chinese: "乾旱", icon: "🏜️", example_en: "Long droughts can easily destroy outdoor crops.", example_zh: "長期的乾旱很容易摧毀戶外農作物。" },
+        { word: "vertical farming", pos: "n.", definition: "Growing plants indoors in tall, stacked layers.", chinese: "垂直農業", icon: "🏢", example_en: "Vertical farming can be built right inside major cities.", example_zh: "垂直農業可以直接建在大城市裡面。" },
+        { word: "controlled environment", pos: "n.", definition: "A place where light, temperature, and water are carefully managed.", chinese: "受控環境", icon: "🎛️", example_en: "Vertical farms operate in a controlled environment to help plants grow faster.", example_zh: "垂直農場在受控環境中運作，幫助植物生長得更快。" },
+        { word: "pesticide", pos: "n.", definition: "A chemical used to kill insects that harm crops.", chinese: "殺蟲劑；農藥", icon: "🚫", example_en: "Indoor vertical farms rarely need chemical pesticides.", example_zh: "室內垂直農場很少需要使用化學農藥。" },
+        { word: "cultured meat", pos: "n.", definition: "Real meat grown from animal cells in a laboratory.", chinese: "培養肉；人造肉", icon: "🧫", example_en: "Lab-grown meat is also referred to as cultured meat.", example_zh: "實驗室培育肉也被稱為培養肉。" },
+        { word: "sterile", pos: "adj.", definition: "Completely clean and free from germs.", chinese: "無菌的", icon: "🧼", example_en: "Researchers place animal cells in a warm, sterile tank.", example_zh: "研究人員將動物細胞放入溫暖且無菌的槽中。" },
+        { word: "nutrient", pos: "n.", definition: "A substance that living things need to grow and stay healthy.", chinese: "營養素", icon: "🥗", example_en: "Scientists feed the cells the nutrients they need to survive.", example_zh: "科學家提供細胞生存所需的營養素。" },
+        { word: "tissue", pos: "n.", definition: "A group of cells that form a part of a living thing, such as muscle.", chinese: "組織", icon: "🧬", example_en: "The cells multiply and develop into real muscle tissue.", example_zh: "這些細胞會繁殖並發育成真正的肌肉組織。" },
+        { word: "entomophagy", pos: "n.", definition: "The practice of eating insects.", chinese: "食蟲；昆蟲食用", icon: "🦗", example_en: "Entomophagy is a common practice in many parts of the world.", example_zh: "食蟲在世界許多地區都是常見的習俗。" },
+        { word: "species", pos: "n.", definition: "A group of living things of the same kind.", chinese: "物種", icon: "🦋", example_en: "People already consume more than 1,900 species of edible insects.", example_zh: "人們已經食用超過一千九百種可食用的昆蟲物種。" },
+        { word: "eco-friendly", pos: "adj.", definition: "Not harmful to the environment.", chinese: "環保的", icon: "🌱", example_en: "Farming insects is far more eco-friendly than raising traditional livestock.", example_zh: "飼養昆蟲比飼養傳統家畜環保得多。" },
+        { word: "hesitant", pos: "adj.", definition: "Unsure or slow to do something because you are not certain about it.", chinese: "猶豫的", icon: "🤔", example_en: "Many consumers are still hesitant to see a whole bug on their plate.", example_zh: "許多消費者對於在盤子上看到整隻昆蟲仍感到猶豫。" },
+        { word: "alternative", pos: "n.", definition: "Another choice that can be used instead of something.", chinese: "替代選擇", icon: "🔀", example_en: "Insects offer a surprising alternative for the future of food.", example_zh: "昆蟲為未來的食物提供了一個令人驚訝的替代選擇。" }
       ],
       questions: [
         { type: "mc", q: "1. Why are vertical farms especially useful for cities like Taipei, Tokyo, and Singapore?", options: ["They require large amounts of chemical pesticides.", "They can grow typhoon-proof fresh produce in densely populated urban areas year-round.", "They are the cheapest way to raise cattle and pigs.", "They rely entirely on natural sunlight and rainwater."], answer: 1 },
@@ -435,7 +439,7 @@ function startLevel(levelId) {
 function renderMenu() {
   cleanupListeners();
   const hubs = [
-    { id: "reading", icon: "📖", title: "Interactive Reading", desc: "6 sections · Find & highlight vocab", tag: "Core Lesson" },
+    { id: "reading", icon: "📖", title: "Interactive Reading", desc: `${currentLevel.reading.length} sections · Find & highlight vocab`, tag: "Core Lesson" },
     { id: "quiz", icon: "❓", title: "Knowledge Check", desc: "Comprehension MC & fill-in quiz", tag: "Core Lesson" },
     { id: "flashcards", icon: "🎴", title: "Vocab Flashcards", desc: `${currentLevel.vocabulary.length} 3D flip cards w/ definitions`, tag: "Core Lesson" },
     { id: "crossword", icon: "🔠", title: "Future Food Crossword", desc: "Interactive clue-based vocab grid", tag: "Game 1" },
@@ -499,17 +503,23 @@ function renderReading() {
   }).join("");
 
   // Tokenize raw passage text BEFORE escaping so HTML entities like apostrophes are never split
-  const interactiveText = passage.text
-    .split(/([A-Za-z0-9]+(?:-[A-Za-z0-9]+)*)/)
-    .map((part, i) => {
-      if (i % 2 === 0) return escHtml(part);
-      const low = part.toLowerCase();
-      const matched = vocab.find(v => {
-        const vw = v.word.toLowerCase();
-        return vw === low || vw.split(" ").includes(low);
-      });
-      const already = matched && foundVocabSet.has(matched.word.toLowerCase());
-      return `<span class="interactive-word ${already ? "revealed" : ""}" data-word="${low}">${escHtml(part)}</span>`;
+  const interactiveParagraphs = passage.text
+    .split(/\n\n+/)
+    .map(para => {
+      const html = para
+        .split(/([A-Za-z0-9]+(?:-[A-Za-z0-9]+)*)/)
+        .map((part, i) => {
+          if (i % 2 === 0) return escHtml(part);
+          const low = part.toLowerCase();
+          const matched = vocab.find(v => {
+            const vw = v.word.toLowerCase();
+            return vw === low || vw.split(" ").includes(low);
+          });
+          const already = matched && foundVocabSet.has(matched.word.toLowerCase());
+          return `<span class="interactive-word ${already ? "revealed" : ""}" data-word="${low}">${escHtml(part)}</span>`;
+        })
+        .join("");
+      return `<p class="passage-text">${html}</p>`;
     })
     .join("");
 
@@ -531,7 +541,7 @@ function renderReading() {
       </div>
 
       <h2 style="color: var(--neon-cyan); margin-bottom:0.65rem;">❖ ${escHtml(passage.section)}</h2>
-      <p class="passage-text">${interactiveText}</p>
+      ${interactiveParagraphs}
       <hr>
 
       <div class="nav-buttons">
