@@ -47,18 +47,18 @@ const courseData = {
         { word: "entomophagy", pos: "n.", definition: "The practice of eating insects as food.", chinese: "食蟲(昆蟲食用)", icon: "🦗", example_en: "Entomophagy is already common in many parts of Asia and Africa.", example_zh: "食蟲習俗在亞洲與非洲許多地區已經很常見。" },
         { word: "lab-grown meat", pos: "n.", definition: "Real meat made from animal cells grown in a laboratory.", chinese: "培養肉", icon: "🧪", example_en: "Lab-grown meat could become cheaper as technology improves.", example_zh: "隨著科技進步，培養肉可能會變得更便宜。" },
         { word: "protein", pos: "n.", definition: "A nutrient in food that helps the body grow and stay strong.", chinese: "蛋白質", icon: "💪", example_en: "Insects like crickets are full of protein and vitamins.", example_zh: "像蟋蟀這樣的昆蟲富含蛋白質與維生素。" },
-        { word: "cell", pos: "n.", definition: "A tiny building block that makes up all living things.", chinese: "細胞", icon: "🔬", example_en: "Scientists take a small group of cells from a healthy animal.", example_zh: "科學家從健康的動物身上取出一小群細胞。" },
+        { word: "cells", pos: "n.", definition: "A tiny building block that makes up all living things.", chinese: "細胞", icon: "🔬", example_en: "Scientists take a small group of cells from a healthy animal.", example_zh: "科學家從健康的動物身上取出一小群細胞。" },
         { word: "nutrient", pos: "n.", definition: "A substance that living things need to grow and stay healthy.", chinese: "營養素", icon: "🥗", example_en: "Scientists give the cells the nutrients they need to grow.", example_zh: "科學家提供細胞生長所需的營養素。" },
         { word: "multiply", pos: "v.", definition: "To increase in number by producing more of the same thing.", chinese: "繁殖；增加", icon: "✖️", example_en: "Over time, the cells multiply and turn into real meat.", example_zh: "隨著時間推移，這些細胞會繁殖並變成真正的肉。" },
         { word: "traditional", pos: "adj.", definition: "Done in the same way for a long time.", chinese: "傳統的", icon: "🏮", example_en: "Traditional farming has helped humans for thousands of years.", example_zh: "傳統農業已經幫助人類數千年了。" },
         { word: "crop", pos: "n.", definition: "A plant grown on a farm for food.", chinese: "農作物", icon: "🌾", example_en: "Growing crops takes a huge amount of land and fresh water.", example_zh: "種植農作物需要大量的土地與淡水。" },
         { word: "environment", pos: "n.", definition: "The natural world, including air, water, land, and living things.", chinese: "環境", icon: "🌿", example_en: "Raising insects is much better for the environment than raising cows.", example_zh: "飼養昆蟲比飼養牛隻對環境友善得多。" },
         { word: "typhoon", pos: "n.", definition: "A very strong storm with heavy rain and wind.", chinese: "颱風", icon: "🌀", example_en: "Indoor farmers do not have to worry about typhoons or bad weather.", example_zh: "室內農夫不必擔心颱風或惡劣天氣。" },
-        { word: "approve", pos: "v.", definition: "To officially say that something is acceptable or allowed.", chinese: "批准", icon: "✅", example_en: "Several countries have already approved lab-grown meat products.", example_zh: "已有數個國家批准了培養肉產品。" },
+        { word: "approved", pos: "v.", definition: "To officially say that something is acceptable or allowed.", chinese: "批准", icon: "✅", example_en: "Several countries have already approved lab-grown meat products.", example_zh: "已有數個國家批准了培養肉產品。" },
         { word: "grind", pos: "v.", definition: "To crush something into very small pieces or powder.", chinese: "磨碎", icon: "🥣", example_en: "Some food companies grind dried insects into a fine powder.", example_zh: "一些食品公司將乾燥的昆蟲磨碎成細粉。" },
         { word: "population", pos: "n.", definition: "The total number of people living in a place.", chinese: "人口", icon: "🌍", example_en: "As the world's population grows, we need new ways to feed everyone.", example_zh: "隨著世界人口成長，我們需要新方法來養活所有人。" },
         { word: "curious", pos: "adj.", definition: "Wanting to learn or know more about something.", chinese: "好奇的", icon: "🔍", example_en: "Staying curious is the first step to discovering future foods.", example_zh: "保持好奇心是探索未來食物的第一步。" },
-        { word: "stack", pos: "v.", definition: "To put things on top of each other in layers.", chinese: "堆疊", icon: "📚", example_en: "In a vertical farm, plants are stacked up like shelves in a building.", example_zh: "在垂直農場中，植物像大樓裡的架子一樣層層堆疊。" }
+        { word: "stacked-up", pos: "v.", definition: "To put things on top of each other in layers.", chinese: "堆疊", icon: "📚", example_en: "In a vertical farm, plants are stacked up like shelves in a building.", example_zh: "在垂直農場中，植物像大樓裡的架子一樣層層堆疊。" }
       ],
       questions: [
         { type: "mc", q: "1. By the year 2050, about how many people could be living on Earth?", options: ["2 billion", "5 billion", "10 billion", "20 billion"], answer: 2 },
@@ -69,19 +69,20 @@ const courseData = {
       activities: {
         crossword: {
           rows: 12,
-          cols: 15,
+          cols: 16,
           across: [
-            { num: 4, row: 1, col: 0, answer: "PROTEIN", clue: "Nutrient in meat, beans, and insects that builds muscle" },
-            { num: 5, row: 3, col: 1, answer: "SUSTAINABLE", clue: "Able to continue without harming nature" },
-            { num: 7, row: 6, col: 3, answer: "FARMLAND", clue: "Land used for growing crops or raising animals" },
-            { num: 8, row: 8, col: 8, answer: "TEXTURE", clue: "How a food feels in your mouth" },
-            { num: 9, row: 11, col: 3, answer: "INDOORS", clue: "Inside a building rather than outside" }
+            { num: 5, row: 2, col: 0, answer: "CATERPILLARS", clue: "Soft, worm-like insects that turn into butterflies" },
+            { num: 6, row: 4, col: 6, answer: "BUGS", clue: "A common word for small insects" },
+            { num: 7, row: 6, col: 5, answer: "DRAGONFLIES", clue: "Fast-flying insects with long bodies and four clear wings" },
+            { num: 8, row: 9, col: 4, answer: "CRICKETS", clue: "Jumping insects often ground into protein powder" },
+            { num: 9, row: 11, col: 0, answer: "TARANTULAS", clue: "Large, hairy spiders eaten as a crispy snack in some countries" }
           ],
           down: [
-            { num: 1, row: 0, col: 1, answer: "FRESH", clue: "Newly picked; not old or stale" },
-            { num: 2, row: 0, col: 4, answer: "VERTICAL", clue: "Growing upward in tall stacked shelves" },
-            { num: 3, row: 0, col: 10, answer: "CELLS", clue: "Tiny building blocks of all living things" },
-            { num: 6, row: 5, col: 9, answer: "INSECTS", clue: "Six-legged creatures like crickets and mealworms" }
+            { num: 1, row: 0, col: 9, answer: "GRASSHOPPERS", clue: "Green or brown insects with strong back legs for leaping" },
+            { num: 2, row: 0, col: 15, answer: "BEETLES", clue: "Insects with hard shells over their wings" },
+            { num: 3, row: 1, col: 3, answer: "TERMITES", clue: "Small insects that live in large groups and eat wood" },
+            { num: 4, row: 1, col: 13, answer: "SCORPIONS", clue: "Desert creatures with pincers and a curved tail" },
+            { num: 5, row: 2, col: 0, answer: "CICADAS", clue: "Loud summer insects that sing in the trees" }
           ]
         },
         wordsearchWords: ["VERTICAL", "PROTEIN", "INSECTS", "TEXTURE", "CURIOUS", "FARMLAND", "INDOORS", "CELLS", "FRESH", "NUTRIENTS"],
@@ -208,20 +209,21 @@ const courseData = {
       ],
       activities: {
         crossword: {
-          rows: 11,
-          cols: 14,
+          rows: 12,
+          cols: 16,
           across: [
-            { num: 5, row: 1, col: 4, answer: "CULTIVATED", clue: "Real animal meat grown from cells in a lab" },
-            { num: 6, row: 3, col: 2, answer: "TEXTURE", clue: "Physical feel of food when chewed" },
-            { num: 7, row: 5, col: 0, answer: "EFFICIENT", clue: "Producing strong results without wasting water or energy" },
-            { num: 8, row: 7, col: 2, answer: "URBAN", clue: "Relating to a city or densely populated area" },
-            { num: 9, row: 10, col: 0, answer: "NUTRIENTS", clue: "Vital substances like iron and vitamin B12 in food" }
+            { num: 5, row: 2, col: 0, answer: "CATERPILLARS", clue: "Soft, worm-like insects that turn into butterflies" },
+            { num: 6, row: 4, col: 6, answer: "BUGS", clue: "A common word for small insects" },
+            { num: 7, row: 6, col: 5, answer: "DRAGONFLIES", clue: "Fast-flying insects with long bodies and four clear wings" },
+            { num: 8, row: 9, col: 4, answer: "CRICKETS", clue: "Jumping insects often ground into protein powder" },
+            { num: 9, row: 11, col: 0, answer: "TARANTULAS", clue: "Large, hairy spiders eaten as a crispy snack in some countries" }
           ],
           down: [
-            { num: 1, row: 0, col: 0, answer: "EDIBLE", clue: "Safe and suitable to eat" },
-            { num: 2, row: 0, col: 5, answer: "SUSTAINABLE", clue: "Eco-friendly and able to last long-term" },
-            { num: 3, row: 0, col: 8, answer: "LIVESTOCK", clue: "Farm animals such as cows, pigs, and chickens" },
-            { num: 4, row: 0, col: 12, answer: "PESTICIDES", clue: "Chemicals sprayed to kill crop pests" }
+            { num: 1, row: 0, col: 9, answer: "GRASSHOPPERS", clue: "Green or brown insects with strong back legs for leaping" },
+            { num: 2, row: 0, col: 15, answer: "BEETLES", clue: "Insects with hard shells over their wings" },
+            { num: 3, row: 1, col: 3, answer: "TERMITES", clue: "Small insects that live in large groups and eat wood" },
+            { num: 4, row: 1, col: 13, answer: "SCORPIONS", clue: "Desert creatures with pincers and a curved tail" },
+            { num: 5, row: 2, col: 0, answer: "CICADAS", clue: "Loud summer insects that sing in the trees" }
           ]
         },
         wordsearchWords: ["CULTIVATED", "LIVESTOCK", "EFFICIENT", "PESTICIDES", "EDIBLE", "URBAN", "MAINSTREAM", "INNOVATION", "PROTEIN", "TEXTURE"],
@@ -395,6 +397,9 @@ let tqTimerInterval = null;
 // Secret Message Challenge state
 let smState = null;
 
+// Bugs vs. Arachnids Lab state
+let bugLabState = null;
+
 function escHtml(str) {
   return String(str)
     .replace(/&/g, "&amp;")
@@ -521,11 +526,12 @@ function renderMenu() {
     { id: "reading", icon: "📖", title: "Interactive Reading", desc: `${currentLevel.reading.length} sections · Find & highlight vocab`, tag: "Core Lesson" },
     { id: "quiz", icon: "❓", title: "Knowledge Check", desc: "Comprehension MC & fill-in quiz", tag: "Core Lesson" },
     { id: "flashcards", icon: "🎴", title: "Vocab Flashcards", desc: `${currentLevel.vocabulary.length} 3D flip cards w/ definitions`, tag: "Core Lesson" },
-    { id: "crossword", icon: "🔠", title: "Future Food Crossword", desc: "Interactive clue-based vocab grid", tag: "Game 1" },
+    { id: "crossword", icon: "🔠", title: "Edible Insects Crossword", desc: "Solve the 10-clue edible insects grid", tag: "Game 1" },
     { id: "wordsearch", icon: "🔎", title: "Word Search", desc: "Find 10 hidden future-food terms", tag: "Game 2" },
     { id: "synonyms", icon: "🔗", title: "Synonym Match", desc: "Fast-paced 4-choice vocab match", tag: "Game 3" },
     { id: "teamquiz", icon: "🏆", title: "Team Quiz Showdown", desc: "Classroom scoreboard & trivia", tag: "Game 4" },
-    { id: "secretmessage", icon: "🕵️", title: "Secret Message Challenge", desc: "Crack 4 animal-emoji future food codes", tag: "Game 5" }
+    { id: "secretmessage", icon: "🕵️", title: "Secret Message Challenge", desc: "Crack 4 animal-emoji future food codes", tag: "Game 5" },
+    { id: "buglab", icon: "🪲", title: "Bugs vs. Arachnids Lab", desc: "Compare anatomy & guess 15 vector creatures", tag: "Game 6" }
   ];
 
   appContainer.innerHTML = `
@@ -558,6 +564,7 @@ function renderMenu() {
       else if (act === "synonyms") startSynonymMatch();
       else if (act === "teamquiz") startTeamQuiz();
       else if (act === "secretmessage") startSecretMessage();
+      else if (act === "buglab") startBugLab();
     });
   });
 }
@@ -995,7 +1002,7 @@ function renderCrossword() {
       <span class="meta-strip" style="margin:0; color:var(--neon-green);">SOLVED: ${s.solvedKeys.size} / ${s.entries.length}</span>
     </div>
     <div class="reading-container animate-pop">
-      <h2 style="margin-bottom:0.4rem;">Future Food Crossword</h2>
+      <h2 style="margin-bottom:0.4rem;">Edible Insects Crossword</h2>
       <p style="color:var(--text-muted); margin-top:0; font-size:0.94rem;">Click a clue or cell and type the vocabulary word. Use Check Grid to verify your answers!</p>
 
       <div class="cw-layout">
@@ -1991,6 +1998,697 @@ function revealSecretMessageLetter() {
     inp.style.background = "rgba(74,222,128,0.16)";
   }
   showToast(`Revealed letter "${expected[targetIdx]}"!`, "info");
+}
+
+/* =========================================================================
+   Game 6: Bugs vs. Arachnids Lab (Comparison + 15 Vector Art Guess & Guide)
+   ========================================================================= */
+
+const CREATURE_LAB_DATA = [
+  {
+    id: "dragonflies",
+    name: "Dragonflies",
+    singular: "Dragonfly",
+    group: "Insect",
+    legs: "6 legs",
+    bodyParts: "3 (Head, Thorax, Abdomen)",
+    trait: "4 long, clear wings & huge compound eyes",
+    fact: "Fast-flying predators that catch mosquitoes in mid-air; eaten fried in parts of Southeast Asia.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#0b1726"/>
+      <ellipse cx="70" cy="52" rx="54" ry="12" transform="rotate(-14 70 52)" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="1.8"/>
+      <ellipse cx="150" cy="52" rx="54" ry="12" transform="rotate(14 150 52)" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="1.8"/>
+      <ellipse cx="74" cy="72" rx="48" ry="10" transform="rotate(10 74 72)" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="1.6"/>
+      <ellipse cx="146" cy="72" rx="48" ry="10" transform="rotate(-10 146 72)" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="1.6"/>
+      <line x1="110" y1="62" x2="110" y2="136" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/>
+      <line x1="110" y1="76" x2="110" y2="132" stroke="#0f172a" stroke-width="2" stroke-dasharray="4 5"/>
+      <ellipse cx="110" cy="56" rx="10" ry="13" fill="#0ea5e9" stroke="#7dd3fc" stroke-width="1.5"/>
+      <circle cx="104" cy="38" r="7" fill="#4ade80" stroke="#bbf7d0" stroke-width="1.5"/>
+      <circle cx="116" cy="38" r="7" fill="#4ade80" stroke="#bbf7d0" stroke-width="1.5"/>
+      <path d="M106 32 L101 24 M114 32 L119 24" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M102 52 L92 60 M102 58 L92 68 M103 64 L94 74 M118 52 L128 60 M118 58 L128 68 M117 64 L126 74" stroke="#7dd3fc" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "tarantulas",
+    name: "Tarantulas",
+    singular: "Tarantula",
+    group: "Arachnid",
+    legs: "8 hairy legs",
+    bodyParts: "2 (Cephalothorax & Abdomen)",
+    trait: "No antennae, no wings, 8 jointed legs & fangs",
+    fact: "Large, hairy spiders cooked as a crispy street snack in Cambodia and parts of South America.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#171124"/>
+      <g stroke="#d97706" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M96 62 L64 34 L38 46"/>
+        <path d="M94 70 L56 60 L30 76"/>
+        <path d="M94 78 L58 88 L36 108"/>
+        <path d="M96 86 L68 112 L52 132"/>
+        <path d="M124 62 L156 34 L182 46"/>
+        <path d="M126 70 L164 60 L190 76"/>
+        <path d="M126 78 L162 88 L184 108"/>
+        <path d="M124 86 L152 112 L168 132"/>
+      </g>
+      <path d="M101 52 L94 36 M119 52 L126 36" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round"/>
+      <ellipse cx="110" cy="102" rx="22" ry="26" fill="#451a03" stroke="#f59e0b" stroke-width="2.2"/>
+      <ellipse cx="110" cy="64" rx="17" ry="15" fill="#78350f" stroke="#fbbf24" stroke-width="2"/>
+      <circle cx="104" cy="56" r="2.2" fill="#facc15"/><circle cx="110" cy="54" r="2.5" fill="#facc15"/><circle cx="116" cy="56" r="2.2" fill="#facc15"/>
+      <circle cx="107" cy="59" r="1.6" fill="#facc15"/><circle cx="113" cy="59" r="1.6" fill="#facc15"/>
+    </svg>`
+  },
+  {
+    id: "caterpillars",
+    name: "Caterpillars",
+    singular: "Caterpillar",
+    group: "Insect",
+    legs: "6 true legs (+ prolegs)",
+    bodyParts: "Segmented larva of a butterfly/moth",
+    trait: "Soft, worm-like body that transforms into a butterfly",
+    fact: "Mopane caterpillars are a popular protein-rich food in southern Africa.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#0d1e18"/>
+      <path d="M24 114 Q110 124 196 108" stroke="#15803d" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <g fill="#4ade80" stroke="#bbf7d0" stroke-width="1.8">
+        <circle cx="172" cy="90" r="13"/>
+        <circle cx="150" cy="84" r="14"/>
+        <circle cx="127" cy="76" r="15"/>
+        <circle cx="103" cy="80" r="15"/>
+        <circle cx="79" cy="88" r="15"/>
+        <circle cx="56" cy="82" r="16" fill="#22c55e"/>
+      </g>
+      <circle cx="50" cy="79" r="3.2" fill="#0f172a"/><circle cx="49" cy="78" r="1.1" fill="#fff"/>
+      <path d="M48 67 L40 52 M56 66 L54 50" stroke="#facc15" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M62 97 L60 107 M74 102 L72 111 M86 102 L85 111" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M118 92 L118 103 M138 97 L138 106 M158 98 L158 107" stroke="#86efac" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="103" cy="76" r="3" fill="#facc15"/><circle cx="127" cy="72" r="3" fill="#facc15"/><circle cx="150" cy="80" r="3" fill="#facc15"/>
+    </svg>`
+  },
+  {
+    id: "cicadas",
+    name: "Cicadas",
+    singular: "Cicada",
+    group: "Insect",
+    legs: "6 legs",
+    bodyParts: "3 (Head, Thorax, Abdomen)",
+    trait: "Wide head, bulging eyes & large veined clear wings",
+    fact: "Famous for their loud summer buzzing song in trees; some species emerge every 13 or 17 years!",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#101c16"/>
+      <path d="M94 56 Q52 78 66 132 Q96 116 104 82 Z" fill="rgba(167,243,208,0.22)" stroke="#6ee7b7" stroke-width="1.8"/>
+      <path d="M126 56 Q168 78 154 132 Q124 116 116 82 Z" fill="rgba(167,243,208,0.22)" stroke="#6ee7b7" stroke-width="1.8"/>
+      <line x1="88" y1="68" x2="72" y2="118" stroke="#34d399" stroke-width="1"/>
+      <line x1="132" y1="68" x2="148" y2="118" stroke="#34d399" stroke-width="1"/>
+      <ellipse cx="110" cy="96" rx="16" ry="28" fill="#14532d" stroke="#4ade80" stroke-width="2"/>
+      <ellipse cx="110" cy="58" rx="19" ry="15" fill="#166534" stroke="#86efac" stroke-width="2"/>
+      <rect x="92" y="34" width="36" height="16" rx="8" fill="#15803d" stroke="#86efac" stroke-width="1.8"/>
+      <circle cx="92" cy="40" r="6" fill="#ef4444" stroke="#fca5a5" stroke-width="1.5"/>
+      <circle cx="128" cy="40" r="6" fill="#ef4444" stroke="#fca5a5" stroke-width="1.5"/>
+      <path d="M103 34 L98 22 M117 34 L122 22" stroke="#facc15" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M92 52 L74 44 M90 62 L72 64 M94 74 L78 86 M128 52 L146 44 M130 62 L148 64 M126 74 L142 86" stroke="#86efac" stroke-width="2" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "termites",
+    name: "Termites",
+    singular: "Termite",
+    group: "Insect",
+    legs: "6 legs",
+    bodyParts: "3 (Broad waist, straight beaded antennae)",
+    trait: "Pale soft body, wood-eating jaws & straight antennae",
+    fact: "Live in huge colonies that build giant mounds and recycle dead wood; eaten roasted in Africa.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#1c150e"/>
+      <g stroke="#d97706" stroke-width="2.2" fill="none" stroke-linecap="round">
+        <path d="M92 64 L72 44 L56 48"/>
+        <path d="M92 74 L74 74 L58 84"/>
+        <path d="M94 84 L78 104 L64 118"/>
+        <path d="M128 64 L148 44 L164 48"/>
+        <path d="M128 74 L146 74 L162 84"/>
+        <path d="M126 84 L142 104 L156 118"/>
+      </g>
+      <ellipse cx="110" cy="102" rx="18" ry="26" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+      <line x1="94" y1="92" x2="126" y2="92" stroke="#d97706" stroke-width="1.4"/>
+      <line x1="92" y1="104" x2="128" y2="104" stroke="#d97706" stroke-width="1.4"/>
+      <line x1="95" y1="115" x2="125" y2="115" stroke="#d97706" stroke-width="1.4"/>
+      <ellipse cx="110" cy="68" rx="14" ry="12" fill="#fde68a" stroke="#f59e0b" stroke-width="2"/>
+      <ellipse cx="110" cy="44" rx="13" ry="14" fill="#d97706" stroke="#fbbf24" stroke-width="2"/>
+      <path d="M103 31 L98 20 L106 28 M117 31 L122 20 L114 28" fill="#92400e" stroke="#fbbf24" stroke-width="1.5"/>
+      <path d="M102 36 L86 22 M118 36 L134 22" stroke="#fcd34d" stroke-width="2" stroke-dasharray="2 3" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "crickets",
+    name: "Crickets",
+    singular: "Cricket",
+    group: "Insect",
+    legs: "6 legs (2 strong jumping hind legs)",
+    bodyParts: "3 (Head, Thorax, Abdomen)",
+    trait: "Very long thread-like antennae & chirping wings",
+    fact: "One of the most sustainable future foods—packed with protein and often ground into cricket flour!",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#181510"/>
+      <path d="M56 64 Q30 28 16 20 M60 60 Q44 22 32 14" stroke="#facc15" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <path d="M124 84 L154 44 L176 116 L192 122" stroke="#d97706" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M84 92 L72 118 M104 94 L100 120" stroke="#b45309" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="122" cy="84" rx="34" ry="15" fill="#78350f" stroke="#f59e0b" stroke-width="2"/>
+      <ellipse cx="86" cy="78" rx="16" ry="13" fill="#92400e" stroke="#fbbf24" stroke-width="2"/>
+      <circle cx="64" cy="74" r="12" fill="#b45309" stroke="#fbbf24" stroke-width="2"/>
+      <circle cx="60" cy="70" r="3.2" fill="#0f172a"/>
+      <path d="M155 86 L174 78 M155 90 L172 98" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "scorpions",
+    name: "Scorpions",
+    singular: "Scorpion",
+    group: "Arachnid",
+    legs: "8 legs (+ 2 front pincers)",
+    bodyParts: "2 (Cephalothorax & Segmented Tail)",
+    trait: "No antennae, 2 large front pincers & curved stinging tail",
+    fact: "Desert arachnids that glow bright blue-green under UV light! Sometimes eaten fried on skewers.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#1a121d"/>
+      <g stroke="#c084fc" stroke-width="2.6" fill="none" stroke-linecap="round">
+        <path d="M98 76 L72 68 L58 80"/>
+        <path d="M98 84 L70 86 L58 100"/>
+        <path d="M100 92 L74 104 L64 120"/>
+        <path d="M102 100 L82 118 L74 134"/>
+        <path d="M122 76 L148 68 L162 80"/>
+        <path d="M122 84 L150 86 L162 100"/>
+        <path d="M120 92 L146 104 L156 120"/>
+        <path d="M118 100 L138 118 L146 134"/>
+      </g>
+      <path d="M98 62 L76 44 Q64 30 78 24 Q84 34 78 40 M122 62 L144 44 Q156 30 142 24 Q136 34 142 40" stroke="#f59e0b" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="110" cy="86" rx="16" ry="26" fill="#581c87" stroke="#d8b4fe" stroke-width="2"/>
+      <path d="M110 112 Q112 138 144 132 Q178 124 176 86 Q174 58 156 54" stroke="#a855f7" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M156 54 L144 58 L152 46 Z" fill="#ef4444" stroke="#fca5a5" stroke-width="1.2"/>
+    </svg>`
+  },
+  {
+    id: "beetles",
+    name: "Beetles",
+    singular: "Beetle",
+    group: "Insect",
+    legs: "6 legs",
+    bodyParts: "3 (Head, Thorax, Abdomen)",
+    trait: "Hard, shiny outer wing shells (elytra) split down the middle",
+    fact: "Beetles are the largest insect group on Earth—and mealworms are actually beetle larvae!",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#0d1726"/>
+      <g stroke="#38bdf8" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M88 64 L62 48 L50 56"/>
+        <path d="M84 82 L54 84 L46 98"/>
+        <path d="M88 102 L60 118 L52 132"/>
+        <path d="M132 64 L158 48 L170 56"/>
+        <path d="M136 82 L166 84 L174 98"/>
+        <path d="M132 102 L160 118 L168 132"/>
+      </g>
+      <ellipse cx="110" cy="92" rx="28" ry="34" fill="#1d4ed8" stroke="#60a5fa" stroke-width="2.5"/>
+      <line x1="110" y1="58" x2="110" y2="126" stroke="#0f172a" stroke-width="2.5"/>
+      <ellipse cx="98" cy="82" rx="6" ry="14" fill="rgba(147,197,253,0.3)"/>
+      <path d="M88 62 Q110 44 132 62 Z" fill="#1e3a8a" stroke="#93c5fd" stroke-width="2"/>
+      <circle cx="110" cy="44" r="11" fill="#1e40af" stroke="#93c5fd" stroke-width="2"/>
+      <path d="M104 34 L94 18 M116 34 L126 18" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "grasshoppers",
+    name: "Grasshoppers",
+    singular: "Grasshopper",
+    group: "Insect",
+    legs: "6 legs (giant leaping hind legs)",
+    bodyParts: "3 (Head, Thorax, Abdomen)",
+    trait: "Short antennae & powerful folded back legs for leaping",
+    fact: "Roasted grasshoppers (chapulines) have been a tasty, crunchy snack in Mexico for centuries.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#0c1f14"/>
+      <path d="M114 78 L148 34 L178 114 L196 120" stroke="#4ade80" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M74 88 L62 118 M94 90 L90 118" stroke="#22c55e" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cx="120" cy="80" rx="38" ry="14" fill="#15803d" stroke="#86efac" stroke-width="2"/>
+      <ellipse cx="82" cy="74" rx="18" ry="14" fill="#16a34a" stroke="#86efac" stroke-width="2"/>
+      <ellipse cx="58" cy="68" rx="12" ry="14" fill="#22c55e" stroke="#bbf7d0" stroke-width="2"/>
+      <circle cx="54" cy="62" r="4" fill="#facc15" stroke="#0f172a" stroke-width="1.2"/>
+      <path d="M52 54 L40 40 M58 53 L52 38" stroke="#bef264" stroke-width="2" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "centipedes",
+    name: "Centipedes",
+    singular: "Centipede",
+    group: "Myriapod",
+    legs: "30+ legs (1 pair per segment)",
+    bodyParts: "Head + many flat repeating body segments",
+    trait: "NEITHER insect nor arachnid! Long flat body with 2 antennae & many legs",
+    fact: "Fast nocturnal hunters—their name means 'hundred feet', though most have between 30 and 382 legs!",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#201014"/>
+      <g stroke="#fb923c" stroke-width="2.2" stroke-linecap="round">
+        <line x1="60" y1="68" x2="54" y2="50"/><line x1="60" y1="88" x2="54" y2="106"/>
+        <line x1="78" y1="64" x2="74" y2="46"/><line x1="78" y1="84" x2="74" y2="102"/>
+        <line x1="96" y1="66" x2="94" y2="48"/><line x1="96" y1="86" x2="94" y2="104"/>
+        <line x1="114" y1="72" x2="114" y2="54"/><line x1="114" y1="92" x2="114" y2="110"/>
+        <line x1="132" y1="76" x2="134" y2="58"/><line x1="132" y1="96" x2="134" y2="114"/>
+        <line x1="150" y1="74" x2="154" y2="56"/><line x1="150" y1="94" x2="154" y2="112"/>
+        <line x1="168" y1="68" x2="174" y2="50"/><line x1="168" y1="88" x2="174" y2="106"/>
+      </g>
+      <g fill="#dc2626" stroke="#fca5a5" stroke-width="1.6">
+        <ellipse cx="44" cy="78" rx="11" ry="10" fill="#991b1b"/>
+        <ellipse cx="60" cy="78" rx="11" ry="10"/>
+        <ellipse cx="78" cy="74" rx="11" ry="10"/>
+        <ellipse cx="96" cy="76" rx="11" ry="10"/>
+        <ellipse cx="114" cy="82" rx="11" ry="10"/>
+        <ellipse cx="132" cy="86" rx="11" ry="10"/>
+        <ellipse cx="150" cy="84" rx="11" ry="10"/>
+        <ellipse cx="168" cy="78" rx="11" ry="10"/>
+      </g>
+      <path d="M34 74 L16 62 M34 82 L16 94" stroke="#facc15" stroke-width="2" stroke-linecap="round"/>
+      <path d="M178 75 L196 64 M178 81 L196 92" stroke="#fb923c" stroke-width="2.2" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "flies",
+    name: "Flies",
+    singular: "Fly",
+    group: "Insect",
+    legs: "6 legs",
+    bodyParts: "3 (Head, Thorax, Abdomen)",
+    trait: "Only 2 wings (1 pair) & giant red compound eyes",
+    fact: "Black soldier fly larvae can turn food waste into high-protein animal feed in just two weeks!",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#111827"/>
+      <ellipse cx="72" cy="84" rx="34" ry="16" transform="rotate(-28 72 84)" fill="rgba(226,232,240,0.2)" stroke="#cbd5e1" stroke-width="1.8"/>
+      <ellipse cx="148" cy="84" rx="34" ry="16" transform="rotate(28 148 84)" fill="rgba(226,232,240,0.2)" stroke="#cbd5e1" stroke-width="1.8"/>
+      <g stroke="#94a3b8" stroke-width="2.2" fill="none" stroke-linecap="round">
+        <path d="M96 66 L76 48 M94 78 L72 84 M96 90 L78 112"/>
+        <path d="M124 66 L144 48 M126 78 L148 84 M124 90 L142 112"/>
+      </g>
+      <ellipse cx="110" cy="100" rx="18" ry="22" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+      <ellipse cx="110" cy="68" rx="16" ry="15" fill="#475569" stroke="#cbd5e1" stroke-width="2"/>
+      <circle cx="101" cy="46" r="9" fill="#ef4444" stroke="#fca5a5" stroke-width="1.6"/>
+      <circle cx="119" cy="46" r="9" fill="#ef4444" stroke="#fca5a5" stroke-width="1.6"/>
+      <path d="M107 38 L104 30 M113 38 L116 30" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "ants",
+    name: "Ants",
+    singular: "Ant",
+    group: "Insect",
+    legs: "6 legs",
+    bodyParts: "3 (Narrow pinched waist)",
+    trait: "Elbowed (bent) antennae & super-strong jaws",
+    fact: "Ants can lift 20–50 times their own body weight! Weaver ants are prized for their citrusy flavor.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#1c1210"/>
+      <g stroke="#f87171" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M100 66 L76 48 L62 56"/>
+        <path d="M98 76 L72 78 L60 92"/>
+        <path d="M100 84 L76 106 L66 124"/>
+        <path d="M120 66 L144 48 L158 56"/>
+        <path d="M122 76 L148 78 L160 92"/>
+        <path d="M120 84 L144 106 L154 124"/>
+      </g>
+      <ellipse cx="110" cy="110" rx="17" ry="22" fill="#991b1b" stroke="#fca5a5" stroke-width="2"/>
+      <ellipse cx="110" cy="74" rx="11" ry="14" fill="#b91c1c" stroke="#fca5a5" stroke-width="2"/>
+      <circle cx="110" cy="44" r="13" fill="#dc2626" stroke="#fca5a5" stroke-width="2"/>
+      <circle cx="104" cy="42" r="2.2" fill="#0f172a"/><circle cx="116" cy="42" r="2.2" fill="#0f172a"/>
+      <path d="M102 33 L90 22 L80 28 M118 33 L130 22 L140 28" stroke="#fca5a5" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "cockroaches",
+    name: "Cockroaches",
+    singular: "Cockroach",
+    group: "Insect",
+    legs: "6 spiny fast-running legs",
+    bodyParts: "3 (Oval flattened shield body)",
+    trait: "Long whip-like antennae & flat oval body",
+    fact: "Have existed for over 300 million years—older than dinosaurs! Farmed in parts of Asia for protein.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#1a1410"/>
+      <path d="M104 34 Q78 14 48 20 M116 34 Q142 14 172 20" stroke="#fbbf24" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <g stroke="#d97706" stroke-width="2.6" fill="none" stroke-linecap="round">
+        <path d="M88 58 L62 46 L52 58"/>
+        <path d="M84 78 L56 82 L48 98"/>
+        <path d="M88 100 L62 118 L54 134"/>
+        <path d="M132 58 L158 46 L168 58"/>
+        <path d="M136 78 L164 82 L172 98"/>
+        <path d="M132 100 L158 118 L166 134"/>
+      </g>
+      <ellipse cx="110" cy="88" rx="25" ry="38" fill="#7c2d12" stroke="#fb923c" stroke-width="2.2"/>
+      <line x1="110" y1="54" x2="110" y2="124" stroke="#431407" stroke-width="1.8"/>
+      <ellipse cx="110" cy="48" rx="18" ry="12" fill="#9a3412" stroke="#fdba74" stroke-width="2"/>
+      <path d="M102 124 L96 136 M118 124 L124 136" stroke="#fb923c" stroke-width="2.2" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "butterflies",
+    name: "Butterflies",
+    singular: "Butterfly",
+    group: "Insect",
+    legs: "6 legs",
+    bodyParts: "3 (Slender body)",
+    trait: "Bright colorful wings held upright & thin club-tipped antennae",
+    fact: "Active during the daytime! They taste flowers with sensors on their feet and pollinate crops.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#11152b"/>
+      <path d="M106 66 Q44 16 32 58 Q30 92 104 82 Z" fill="#f97316" stroke="#fed7aa" stroke-width="2"/>
+      <path d="M114 66 Q176 16 188 58 Q190 92 116 82 Z" fill="#f97316" stroke="#fed7aa" stroke-width="2"/>
+      <path d="M106 82 Q52 88 56 120 Q82 134 106 98 Z" fill="#fb923c" stroke="#fed7aa" stroke-width="2"/>
+      <path d="M114 82 Q168 88 164 120 Q138 134 114 98 Z" fill="#fb923c" stroke="#fed7aa" stroke-width="2"/>
+      <circle cx="62" cy="56" r="8" fill="#fef08a"/><circle cx="158" cy="56" r="8" fill="#fef08a"/>
+      <circle cx="76" cy="106" r="5" fill="#38bdf8"/><circle cx="144" cy="106" r="5" fill="#38bdf8"/>
+      <ellipse cx="110" cy="82" rx="5" ry="30" fill="#1e293b" stroke="#f8fafc" stroke-width="1.5"/>
+      <circle cx="110" cy="48" r="6" fill="#0f172a" stroke="#f8fafc" stroke-width="1.5"/>
+      <path d="M107 43 Q96 24 88 22 M113 43 Q124 24 132 22" stroke="#facc15" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <circle cx="88" cy="22" r="2.8" fill="#facc15"/><circle cx="132" cy="22" r="2.8" fill="#facc15"/>
+    </svg>`
+  },
+  {
+    id: "moths",
+    name: "Moths",
+    singular: "Moth",
+    group: "Insect",
+    legs: "6 legs",
+    bodyParts: "3 (Fuzzy plump body)",
+    trait: "Feathery antennae, fuzzy body & wings spread flat at rest",
+    fact: "Mostly active at night! Silkworm moths produce silk—and their pupae are eaten as a snack in East Asia.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#161426"/>
+      <path d="M104 62 Q40 34 26 74 Q42 108 104 92 Z" fill="#a78bfa" stroke="#ddd6fe" stroke-width="2"/>
+      <path d="M116 62 Q180 34 194 74 Q178 108 116 92 Z" fill="#a78bfa" stroke="#ddd6fe" stroke-width="2"/>
+      <path d="M104 90 Q58 102 68 128 Q94 130 106 106 Z" fill="#7c3aed" stroke="#ddd6fe" stroke-width="1.8"/>
+      <path d="M116 90 Q162 102 152 128 Q126 130 114 106 Z" fill="#7c3aed" stroke="#ddd6fe" stroke-width="1.8"/>
+      <circle cx="64" cy="74" r="9" fill="#1e1b4b" stroke="#facc15" stroke-width="2.2"/>
+      <circle cx="156" cy="74" r="9" fill="#1e1b4b" stroke="#facc15" stroke-width="2.2"/>
+      <ellipse cx="110" cy="84" rx="10" ry="28" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+      <circle cx="110" cy="52" r="8" fill="#fde68a" stroke="#f59e0b" stroke-width="1.8"/>
+      <path d="M105 45 L88 26 M98 37 L92 37 M94 33 L88 33 M91 29 L85 29" stroke="#facc15" stroke-width="2" stroke-linecap="round"/>
+      <path d="M115 45 L132 26 M122 37 L128 37 M126 33 L132 33 M129 29 L135 29" stroke="#facc15" stroke-width="2" stroke-linecap="round"/>
+    </svg>`
+  }
+];
+
+function startBugLab() {
+  const deck = [...CREATURE_LAB_DATA].sort(() => Math.random() - 0.5);
+  bugLabState = {
+    tab: "guide", // "guide" | "guess" | "gallery"
+    galleryFilter: "ALL",
+    deck,
+    index: 0,
+    score: 0,
+    step: "name", // "name" -> "group" -> "done"
+    nameCorrect: false,
+    groupCorrect: false,
+    nameOptions: [],
+    completed: false
+  };
+  prepareBugLabRound();
+  renderBugLab();
+}
+
+function prepareBugLabRound() {
+  const s = bugLabState;
+  const current = s.deck[s.index];
+  if (!current) return;
+  const distractors = CREATURE_LAB_DATA
+    .filter(c => c.id !== current.id)
+    .sort(() => Math.random() - 0.5)
+    .slice(0, 3)
+    .map(c => c.name);
+  s.nameOptions = [current.name, ...distractors].sort(() => Math.random() - 0.5);
+  s.step = "name";
+  s.nameCorrect = false;
+  s.groupCorrect = false;
+}
+
+function renderBugLab() {
+  cleanupListeners();
+  const s = bugLabState;
+
+  let bodyHTML = "";
+  if (s.tab === "guide") {
+    bodyHTML = renderBugLabGuideHTML();
+  } else if (s.tab === "guess") {
+    bodyHTML = renderBugLabGuessHTML();
+  } else {
+    bodyHTML = renderBugLabGalleryHTML();
+  }
+
+  appContainer.innerHTML = `
+    <div class="top-bar-row">
+      <button class="action-btn btn-inline" id="btn-back-hub">← Back to Hub</button>
+      <span class="meta-strip" style="margin:0; color:var(--neon-green);">CREATURE SCORE: ${s.score} / ${s.deck.length * 2}</span>
+    </div>
+    <div class="reading-container animate-pop">
+      <h2 style="margin-bottom:0.35rem;">🪲 Bugs (Insects) vs. Arachnids Lab</h2>
+      <p style="color:var(--text-muted); margin-top:0; font-size:0.95rem;">Learn how to tell insects and arachnids apart, test your eye on 15 custom vector creatures, and explore the full field guide.</p>
+
+      <div class="toolbar-row" style="margin-bottom:1.2rem;">
+        <button class="action-btn btn-inline ${s.tab === "guide" ? "btn-accent" : ""}" data-bl-tab="guide">📚 1. Insects vs. Arachnids</button>
+        <button class="action-btn btn-inline ${s.tab === "guess" ? "btn-accent" : ""}" data-bl-tab="guess">🎯 2. Guess the Creature (${s.index + 1}/${s.deck.length})</button>
+        <button class="action-btn btn-inline ${s.tab === "gallery" ? "btn-accent" : ""}" data-bl-tab="gallery">🖼️ 3. Vector Field Guide (15)</button>
+      </div>
+
+      ${bodyHTML}
+    </div>
+  `;
+
+  document.getElementById("btn-back-hub").addEventListener("click", renderMenu);
+  appContainer.querySelectorAll("[data-bl-tab]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      s.tab = btn.dataset.blTab;
+      renderBugLab();
+    });
+  });
+
+  if (s.tab === "guide") {
+    document.getElementById("btn-bl-start-guess")?.addEventListener("click", () => {
+      s.tab = "guess";
+      renderBugLab();
+    });
+  } else if (s.tab === "guess") {
+    bindBugLabGuessEvents();
+  } else if (s.tab === "gallery") {
+    appContainer.querySelectorAll("[data-bl-filter]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        s.galleryFilter = btn.dataset.blFilter;
+        renderBugLab();
+      });
+    });
+  }
+}
+
+function renderBugLabGuideHTML() {
+  return `
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; margin-bottom:1.1rem;">
+      <div style="padding:1.15rem; border-radius:14px; background:rgba(74,222,128,0.08); border:1px solid rgba(74,222,128,0.4);">
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.65rem;">
+          <h3 style="margin:0; color:var(--neon-green); font-size:1.2rem;">🐞 Insects (Bugs)</h3>
+          <span style="padding:3px 10px; border-radius:999px; background:rgba(74,222,128,0.2); color:var(--neon-green); font-weight:800; font-size:0.82rem;">6 LEGS</span>
+        </div>
+        <ul style="margin:0; padding-left:1.2rem; color:#e2e8f0; line-height:1.75; font-size:0.95rem;">
+          <li><strong>Body Parts:</strong> <strong>3</strong> sections (Head, Thorax, Abdomen)</li>
+          <li><strong>Legs:</strong> <strong>6</strong> legs (3 pairs attached to the thorax)</li>
+          <li><strong>Antennae:</strong> <strong>Yes</strong> — 1 pair of feelers on the head</li>
+          <li><strong>Wings:</strong> <strong>Often</strong> (2 or 4 wings, like dragonflies &amp; butterflies)</li>
+          <li><strong>Examples:</strong> Crickets, Grasshoppers, Beetles, Ants, Flies, Cicadas, Termites, Cockroaches, Dragonflies, Butterflies, Moths, Caterpillars (larvae)</li>
+        </ul>
+      </div>
+
+      <div style="padding:1.15rem; border-radius:14px; background:rgba(167,139,250,0.09); border:1px solid rgba(167,139,250,0.45);">
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.65rem;">
+          <h3 style="margin:0; color:#c4b5fd; font-size:1.2rem;">🕷️ Arachnids</h3>
+          <span style="padding:3px 10px; border-radius:999px; background:rgba(167,139,250,0.22); color:#ddd6fe; font-weight:800; font-size:0.82rem;">8 LEGS</span>
+        </div>
+        <ul style="margin:0; padding-left:1.2rem; color:#e2e8f0; line-height:1.75; font-size:0.95rem;">
+          <li><strong>Body Parts:</strong> <strong>2</strong> sections (Cephalothorax + Abdomen)</li>
+          <li><strong>Legs:</strong> <strong>8</strong> jointed legs (4 pairs)</li>
+          <li><strong>Antennae:</strong> <strong>No</strong> antennae</li>
+          <li><strong>Wings:</strong> <strong>Never</strong> have wings</li>
+          <li><strong>Examples:</strong> Tarantulas (spiders) and Scorpions (which also have 2 front pincers and a curved tail)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="padding:0.95rem 1.15rem; border-radius:12px; background:rgba(250,204,21,0.09); border:1px solid rgba(250,204,21,0.4); margin-bottom:1.2rem; color:#fef9c3; font-size:0.95rem; line-height:1.6;">
+      <strong style="color:var(--neon-amber);">⚡ Trick Question Alert — What about Centipedes?</strong><br>
+      Centipedes are <strong>NEITHER</strong> insects nor arachnids! They belong to a third group called <strong>Myriapods</strong> ("many-footed"). They have <strong>30+ legs</strong> (1 pair per body segment) and 2 antennae.
+    </div>
+
+    <div style="text-align:center;">
+      <button class="action-btn btn-correct" id="btn-bl-start-guess" style="max-width:340px;">Start Guessing Game (15 Creatures) →</button>
+    </div>
+  `;
+}
+
+function renderBugLabGuessHTML() {
+  const s = bugLabState;
+  if (s.completed) {
+    return `
+      <div style="text-align:center; padding:1.5rem 0;">
+        <div style="font-size:3.6rem; margin-bottom:0.4rem;">🏆</div>
+        <h2>Creature Lab Complete!</h2>
+        <p style="font-size:1.15rem; color:#e2e8f0;">You scored <strong style="color:var(--neon-green);">${s.score} / ${s.deck.length * 2}</strong> across all 15 creatures!</p>
+        <div class="nav-buttons" style="max-width:460px; margin:1.4rem auto 0 auto;">
+          <button class="action-btn" id="btn-bl-replay">Play Again</button>
+          <button class="action-btn btn-correct" id="btn-bl-view-gallery">View All 15 Vectors</button>
+        </div>
+      </div>
+    `;
+  }
+
+  const c = s.deck[s.index];
+  const groupColors = {
+    Insect: "var(--neon-green)",
+    Arachnid: "#c4b5fd",
+    Myriapod: "var(--neon-amber)"
+  };
+
+  let stepHTML = "";
+  if (s.step === "name") {
+    stepHTML = `
+      <p style="font-weight:700; color:#fff; font-size:1.08rem; margin:0.6rem 0;">Step 1 of 2: Which creature is shown in the vector art?</p>
+      <div class="card-grid" style="grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:12px;">
+        ${s.nameOptions.map(opt => `
+          <button class="action-btn bl-name-opt" style="margin-top:0; padding:0.9rem;" data-opt="${escHtml(opt)}">${escHtml(opt)}</button>
+        `).join("")}
+      </div>
+    `;
+  } else if (s.step === "group") {
+    stepHTML = `
+      <div class="inline-feedback ${s.nameCorrect ? "ok" : "bad"}" style="margin-bottom:0.9rem;">
+        ${s.nameCorrect ? `✓ Correct! These are <strong>${escHtml(c.name)}</strong> (+10 BP).` : `✗ These are <strong>${escHtml(c.name)}</strong>!`}
+      </div>
+      <p style="font-weight:700; color:#fff; font-size:1.08rem; margin:0.4rem 0 0.7rem 0;">Step 2 of 2: Is a ${escHtml(c.singular)} an Insect, an Arachnid, or a Myriapod?</p>
+      <div class="card-grid" style="grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:12px;">
+        <button class="action-btn bl-group-opt" style="margin-top:0; padding:0.95rem;" data-grp="Insect">🐞 Insect (6 legs)</button>
+        <button class="action-btn bl-group-opt" style="margin-top:0; padding:0.95rem;" data-grp="Arachnid">🕷️ Arachnid (8 legs)</button>
+        <button class="action-btn bl-group-opt" style="margin-top:0; padding:0.95rem;" data-grp="Myriapod">🐛 Myriapod (30+ legs)</button>
+      </div>
+    `;
+  } else {
+    stepHTML = `
+      <div class="inline-feedback ${s.groupCorrect ? "ok" : "bad"}" style="margin-bottom:0.9rem;">
+        ${s.groupCorrect
+          ? `✓ Spot on! <strong>${escHtml(c.name)}</strong> are <strong style="color:${groupColors[c.group]};">${escHtml(c.group)}s</strong> (+10 BP).`
+          : `✗ Good try! <strong>${escHtml(c.name)}</strong> are <strong style="color:${groupColors[c.group]};">${escHtml(c.group)}s</strong> (${escHtml(c.legs)}).`
+        }
+      </div>
+      <div style="padding:0.95rem 1.1rem; border-radius:12px; background:rgba(15,23,42,0.7); border:1px solid rgba(56,189,248,0.3); text-align:left; margin-bottom:1rem; font-size:0.94rem; line-height:1.6;">
+        <div><strong style="color:var(--neon-cyan);">Anatomy:</strong> ${escHtml(c.legs)} · ${escHtml(c.bodyParts)}</div>
+        <div><strong style="color:var(--neon-amber);">Key Clue:</strong> ${escHtml(c.trait)}</div>
+        <div style="color:#cbd5e1; margin-top:4px;">${escHtml(c.fact)}</div>
+      </div>
+      <button class="action-btn btn-correct" id="btn-bl-next" style="max-width:300px;">
+        ${s.index === s.deck.length - 1 ? "Finish Creature Lab 🏆" : "Next Creature →"}
+      </button>
+    `;
+  }
+
+  return `
+    <div style="text-align:center;">
+      <div class="meta-strip">
+        <span>CREATURE ${s.index + 1} OF ${s.deck.length}</span>
+        <span style="color:var(--neon-cyan);">COUNT THE LEGS &amp; BODY PARTS</span>
+      </div>
+      <div style="max-width:340px; margin:0.6rem auto 1rem auto; border-radius:16px; overflow:hidden; border:2px solid rgba(56,189,248,0.45); box-shadow:0 10px 28px rgba(0,0,0,0.45);">
+        ${c.svg}
+      </div>
+      ${stepHTML}
+    </div>
+  `;
+}
+
+function bindBugLabGuessEvents() {
+  const s = bugLabState;
+  const c = s.deck[s.index];
+
+  document.getElementById("btn-bl-replay")?.addEventListener("click", () => {
+    startBugLab();
+    bugLabState.tab = "guess";
+    renderBugLab();
+  });
+  document.getElementById("btn-bl-view-gallery")?.addEventListener("click", () => {
+    s.tab = "gallery";
+    renderBugLab();
+  });
+
+  appContainer.querySelectorAll(".bl-name-opt").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const chosen = btn.dataset.opt;
+      s.nameCorrect = chosen === c.name;
+      if (s.nameCorrect) {
+        s.score++;
+        updateXP(10);
+      }
+      s.step = "group";
+      renderBugLab();
+    });
+  });
+
+  appContainer.querySelectorAll(".bl-group-opt").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const chosen = btn.dataset.grp;
+      s.groupCorrect = chosen === c.group;
+      if (s.groupCorrect) {
+        s.score++;
+        updateXP(10);
+      }
+      s.step = "done";
+      renderBugLab();
+    });
+  });
+
+  document.getElementById("btn-bl-next")?.addEventListener("click", () => {
+    if (s.index < s.deck.length - 1) {
+      s.index++;
+      prepareBugLabRound();
+    } else {
+      s.completed = true;
+      updateXP(35);
+      showToast("Creature Lab Complete! +35 Bio Points Bonus!", "success");
+    }
+    renderBugLab();
+  });
+}
+
+function renderBugLabGalleryHTML() {
+  const s = bugLabState;
+  const items = s.galleryFilter === "ALL"
+    ? CREATURE_LAB_DATA
+    : CREATURE_LAB_DATA.filter(c => c.group === s.galleryFilter);
+
+  const badgeStyle = (group) => {
+    if (group === "Insect") return "background:rgba(74,222,128,0.18); color:var(--neon-green); border:1px solid rgba(74,222,128,0.45);";
+    if (group === "Arachnid") return "background:rgba(167,139,250,0.2); color:#ddd6fe; border:1px solid rgba(167,139,250,0.45);";
+    return "background:rgba(250,204,21,0.18); color:var(--neon-amber); border:1px solid rgba(250,204,21,0.45);";
+  };
+
+  return `
+    <div class="toolbar-row" style="margin-bottom:1rem;">
+      <button class="mini-btn ${s.galleryFilter === "ALL" ? "btn-accent" : ""}" data-bl-filter="ALL">All (15)</button>
+      <button class="mini-btn ${s.galleryFilter === "Insect" ? "btn-accent" : ""}" data-bl-filter="Insect">🐞 Insects (12)</button>
+      <button class="mini-btn ${s.galleryFilter === "Arachnid" ? "btn-accent" : ""}" data-bl-filter="Arachnid">🕷️ Arachnids (2)</button>
+      <button class="mini-btn ${s.galleryFilter === "Myriapod" ? "btn-accent" : ""}" data-bl-filter="Myriapod">🐛 Myriapods (1)</button>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:14px;">
+      ${items.map(c => `
+        <div style="border-radius:14px; overflow:hidden; background:rgba(15,23,42,0.78); border:1px solid rgba(148,163,184,0.22); display:flex; flex-direction:column;">
+          <div style="width:100%; aspect-ratio:220/150; overflow:hidden;">${c.svg}</div>
+          <div style="padding:0.85rem; flex:1; display:flex; flex-direction:column; gap:6px;">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+              <strong style="color:#fff; font-size:1.05rem;">${escHtml(c.name)}</strong>
+              <span style="font-size:0.74rem; font-weight:800; padding:2px 8px; border-radius:999px; ${badgeStyle(c.group)}">${escHtml(c.group.toUpperCase())}</span>
+            </div>
+            <div style="font-size:0.82rem; color:var(--neon-cyan); font-weight:600;">${escHtml(c.legs)}</div>
+            <div style="font-size:0.82rem; color:#cbd5e1; line-height:1.45;">${escHtml(c.fact)}</div>
+          </div>
+        </div>
+      `).join("")}
+    </div>
+  `;
 }
 
 /* =========================================================================
