@@ -47,18 +47,18 @@ const courseData = {
         { word: "entomophagy", pos: "n.", definition: "The practice of eating insects as food.", chinese: "食蟲(昆蟲食用)", icon: "🦗", example_en: "Entomophagy is already common in many parts of Asia and Africa.", example_zh: "食蟲習俗在亞洲與非洲許多地區已經很常見。" },
         { word: "lab-grown meat", pos: "n.", definition: "Real meat made from animal cells grown in a laboratory.", chinese: "培養肉", icon: "🧪", example_en: "Lab-grown meat could become cheaper as technology improves.", example_zh: "隨著科技進步，培養肉可能會變得更便宜。" },
         { word: "protein", pos: "n.", definition: "A nutrient in food that helps the body grow and stay strong.", chinese: "蛋白質", icon: "💪", example_en: "Insects like crickets are full of protein and vitamins.", example_zh: "像蟋蟀這樣的昆蟲富含蛋白質與維生素。" },
-        { word: "cells", pos: "n.", definition: "A tiny building block that makes up all living things.", chinese: "細胞", icon: "🔬", example_en: "Scientists take a small group of cells from a healthy animal.", example_zh: "科學家從健康的動物身上取出一小群細胞。" },
+        { word: "cell", pos: "n.", definition: "A tiny building block that makes up all living things.", chinese: "細胞", icon: "🔬", example_en: "Scientists take a small group of cells from a healthy animal.", example_zh: "科學家從健康的動物身上取出一小群細胞。" },
         { word: "nutrient", pos: "n.", definition: "A substance that living things need to grow and stay healthy.", chinese: "營養素", icon: "🥗", example_en: "Scientists give the cells the nutrients they need to grow.", example_zh: "科學家提供細胞生長所需的營養素。" },
         { word: "multiply", pos: "v.", definition: "To increase in number by producing more of the same thing.", chinese: "繁殖；增加", icon: "✖️", example_en: "Over time, the cells multiply and turn into real meat.", example_zh: "隨著時間推移，這些細胞會繁殖並變成真正的肉。" },
         { word: "traditional", pos: "adj.", definition: "Done in the same way for a long time.", chinese: "傳統的", icon: "🏮", example_en: "Traditional farming has helped humans for thousands of years.", example_zh: "傳統農業已經幫助人類數千年了。" },
         { word: "crop", pos: "n.", definition: "A plant grown on a farm for food.", chinese: "農作物", icon: "🌾", example_en: "Growing crops takes a huge amount of land and fresh water.", example_zh: "種植農作物需要大量的土地與淡水。" },
         { word: "environment", pos: "n.", definition: "The natural world, including air, water, land, and living things.", chinese: "環境", icon: "🌿", example_en: "Raising insects is much better for the environment than raising cows.", example_zh: "飼養昆蟲比飼養牛隻對環境友善得多。" },
         { word: "typhoon", pos: "n.", definition: "A very strong storm with heavy rain and wind.", chinese: "颱風", icon: "🌀", example_en: "Indoor farmers do not have to worry about typhoons or bad weather.", example_zh: "室內農夫不必擔心颱風或惡劣天氣。" },
-        { word: "approved", pos: "v.", definition: "To officially say that something is acceptable or allowed.", chinese: "批准", icon: "✅", example_en: "Several countries have already approved lab-grown meat products.", example_zh: "已有數個國家批准了培養肉產品。" },
+        { word: "approve", pos: "v.", definition: "To officially say that something is acceptable or allowed.", chinese: "批准", icon: "✅", example_en: "Several countries have already approved lab-grown meat products.", example_zh: "已有數個國家批准了培養肉產品。" },
         { word: "grind", pos: "v.", definition: "To crush something into very small pieces or powder.", chinese: "磨碎", icon: "🥣", example_en: "Some food companies grind dried insects into a fine powder.", example_zh: "一些食品公司將乾燥的昆蟲磨碎成細粉。" },
         { word: "population", pos: "n.", definition: "The total number of people living in a place.", chinese: "人口", icon: "🌍", example_en: "As the world's population grows, we need new ways to feed everyone.", example_zh: "隨著世界人口成長，我們需要新方法來養活所有人。" },
         { word: "curious", pos: "adj.", definition: "Wanting to learn or know more about something.", chinese: "好奇的", icon: "🔍", example_en: "Staying curious is the first step to discovering future foods.", example_zh: "保持好奇心是探索未來食物的第一步。" },
-        { word: "stacked-up", pos: "v.", definition: "To put things on top of each other in layers.", chinese: "堆疊", icon: "📚", example_en: "In a vertical farm, plants are stacked up like shelves in a building.", example_zh: "在垂直農場中，植物像大樓裡的架子一樣層層堆疊。" }
+        { word: "stack", pos: "v.", definition: "To put things on top of each other in layers.", chinese: "堆疊", icon: "📚", example_en: "In a vertical farm, plants are stacked up like shelves in a building.", example_zh: "在垂直農場中，植物像大樓裡的架子一樣層層堆疊。" }
       ],
       questions: [
         { type: "mc", q: "1. By the year 2050, about how many people could be living on Earth?", options: ["2 billion", "5 billion", "10 billion", "20 billion"], answer: 2 },
@@ -400,6 +400,9 @@ let smState = null;
 // Bugs vs. Arachnids Lab state
 let bugLabState = null;
 
+// World Bug Cuisine state
+let worldBugState = null;
+
 function escHtml(str) {
   return String(str)
     .replace(/&/g, "&amp;")
@@ -531,7 +534,8 @@ function renderMenu() {
     { id: "synonyms", icon: "🔗", title: "Synonym Match", desc: "Fast-paced 4-choice vocab match", tag: "Game 3" },
     { id: "teamquiz", icon: "🏆", title: "Team Quiz Showdown", desc: "Classroom scoreboard & trivia", tag: "Game 4" },
     { id: "secretmessage", icon: "🕵️", title: "Secret Message Challenge", desc: "Crack 4 animal-emoji future food codes", tag: "Game 5" },
-    { id: "buglab", icon: "🪲", title: "Bugs vs. Arachnids Lab", desc: "Compare anatomy & guess 15 vector creatures", tag: "Game 6" }
+    { id: "buglab", icon: "🪲", title: "Bugs vs. Arachnids Lab", desc: "Compare anatomy & guess 15 vector creatures", tag: "Game 6" },
+    { id: "worldbugs", icon: "🌍", title: "World Bug Cuisine", desc: "Guess which country eats 12 edible insects", tag: "Game 7" }
   ];
 
   appContainer.innerHTML = `
@@ -565,6 +569,7 @@ function renderMenu() {
       else if (act === "teamquiz") startTeamQuiz();
       else if (act === "secretmessage") startSecretMessage();
       else if (act === "buglab") startBugLab();
+      else if (act === "worldbugs") startWorldBugs();
     });
   });
 }
@@ -2684,6 +2689,461 @@ function renderBugLabGalleryHTML() {
             </div>
             <div style="font-size:0.82rem; color:var(--neon-cyan); font-weight:600;">${escHtml(c.legs)}</div>
             <div style="font-size:0.82rem; color:#cbd5e1; line-height:1.45;">${escHtml(c.fact)}</div>
+          </div>
+        </div>
+      `).join("")}
+    </div>
+  `;
+}
+
+/* =========================================================================
+   Game 7: World Bug Cuisine (Guess the Country + Vector Art Atlas)
+   ========================================================================= */
+
+const WORLD_BUG_COUNTRIES = [
+  { name: "Thailand", flag: "🇹🇭" },
+  { name: "Mexico", flag: "🇲🇽" },
+  { name: "Cambodia", flag: "🇰🇭" },
+  { name: "Cameroon", flag: "🇨🇲" },
+  { name: "Nigeria", flag: "🇳🇬" },
+  { name: "China", flag: "🇨🇳" },
+  { name: "Philippines", flag: "🇵🇭" },
+  { name: "Colombia", flag: "🇨🇴" },
+  { name: "Australia", flag: "🇦🇺" },
+  { name: "United Kingdom", flag: "🇬🇧" },
+  { name: "Japan", flag: "🇯🇵" }
+];
+
+const WORLD_BUG_CUISINE = [
+  {
+    id: "thailand_scorpions",
+    dish: "Fried Scorpions",
+    country: "Thailand",
+    flag: "🇹🇭",
+    clue: "Served crispy on wooden skewers at famous Bangkok night markets like Khao San Road.",
+    fact: "Street vendors deep-fry scorpions with soy sauce and pepper—heat neutralizes their venom, leaving a crunchy, nutty snack.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#1a121d"/>
+      <line x1="22" y1="132" x2="194" y2="24" stroke="#d97706" stroke-width="3.5" stroke-linecap="round"/>
+      <g stroke="#c084fc" stroke-width="2.5" fill="none" stroke-linecap="round">
+        <path d="M98 76 L72 68 L58 80"/><path d="M98 84 L70 86 L58 100"/>
+        <path d="M100 92 L74 104 L64 120"/><path d="M102 100 L82 118 L74 134"/>
+        <path d="M122 76 L148 68 L162 80"/><path d="M122 84 L150 86 L162 100"/>
+        <path d="M120 92 L146 104 L156 120"/><path d="M118 100 L138 118 L146 134"/>
+      </g>
+      <path d="M98 62 L76 44 Q64 30 78 24 Q84 34 78 40 M122 62 L144 44 Q156 30 142 24 Q136 34 142 40" stroke="#f59e0b" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="110" cy="86" rx="16" ry="26" fill="#581c87" stroke="#d8b4fe" stroke-width="2"/>
+      <path d="M110 112 Q112 138 144 132 Q178 124 176 86 Q174 58 156 54" stroke="#a855f7" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+      <path d="M156 54 L144 58 L152 46 Z" fill="#ef4444" stroke="#fca5a5" stroke-width="1.2"/>
+    </svg>`
+  },
+  {
+    id: "mexico_cricket_tacos",
+    dish: "Cricket Tacos",
+    country: "Mexico",
+    flag: "🇲🇽",
+    clue: "Toasted crickets seasoned with lime, garlic, and chili folded inside warm corn tortillas.",
+    fact: "Edible insects have been part of traditional cuisine here since Aztec times, especially in Oaxaca.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#1b140d"/>
+      <path d="M34 114 Q110 18 186 114 Z" fill="#facc15" stroke="#fde047" stroke-width="2.5"/>
+      <path d="M46 112 Q110 56 174 112" fill="#15803d" stroke="#4ade80" stroke-width="2"/>
+      <circle cx="82" cy="96" r="5" fill="#ef4444"/><circle cx="136" cy="96" r="5" fill="#ef4444"/>
+      <circle cx="110" cy="86" r="5" fill="#4ade80"/>
+      <g transform="translate(64,54) scale(0.45)">
+        <path d="M124 84 L154 44 L176 116" stroke="#b45309" stroke-width="8" fill="none" stroke-linecap="round"/>
+        <ellipse cx="115" cy="84" rx="34" ry="15" fill="#78350f" stroke="#f59e0b" stroke-width="3"/>
+        <circle cx="70" cy="76" r="12" fill="#92400e" stroke="#fbbf24" stroke-width="3"/>
+        <path d="M64 68 Q34 32 18 22" stroke="#facc15" stroke-width="3" fill="none"/>
+      </g>
+      <path d="M32 114 Q110 132 188 114" fill="#eab308" stroke="#fef08a" stroke-width="2"/>
+    </svg>`
+  },
+  {
+    id: "cambodia_spiders",
+    dish: "Crispy Spiders (Tarantulas)",
+    country: "Cambodia",
+    flag: "🇰🇭",
+    clue: "Deep-fried hairy tarantulas seasoned with garlic and salt—famous in the town of Skuon.",
+    fact: "Known locally as 'a-ping', these crunchy spiders are said to taste like a mix of crispy chicken and crab!",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#171124"/>
+      <g stroke="#d97706" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M96 62 L64 34 L38 46"/><path d="M94 70 L56 60 L30 76"/>
+        <path d="M94 78 L58 88 L36 108"/><path d="M96 86 L68 112 L52 132"/>
+        <path d="M124 62 L156 34 L182 46"/><path d="M126 70 L164 60 L190 76"/>
+        <path d="M126 78 L162 88 L184 108"/><path d="M124 86 L152 112 L168 132"/>
+      </g>
+      <path d="M101 52 L94 36 M119 52 L126 36" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round"/>
+      <ellipse cx="110" cy="102" rx="22" ry="26" fill="#451a03" stroke="#f59e0b" stroke-width="2.2"/>
+      <ellipse cx="110" cy="64" rx="17" ry="15" fill="#78350f" stroke="#fbbf24" stroke-width="2"/>
+      <circle cx="104" cy="56" r="2.2" fill="#facc15"/><circle cx="110" cy="54" r="2.5" fill="#facc15"/><circle cx="116" cy="56" r="2.2" fill="#facc15"/>
+    </svg>`
+  },
+  {
+    id: "cameroon_beetles",
+    dish: "Roasted Beetles",
+    country: "Cameroon",
+    flag: "🇨🇲",
+    clue: "Palm weevil beetles and grubs roasted with spices or grilled on skewers in Central Africa.",
+    fact: "Rich in healthy fats and iron, beetles and their larvae are a prized delicacy across Central African markets.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#0d1726"/>
+      <g stroke="#38bdf8" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M88 64 L62 48 L50 56"/><path d="M84 82 L54 84 L46 98"/><path d="M88 102 L60 118 L52 132"/>
+        <path d="M132 64 L158 48 L170 56"/><path d="M136 82 L166 84 L174 98"/><path d="M132 102 L160 118 L168 132"/>
+      </g>
+      <ellipse cx="110" cy="92" rx="28" ry="34" fill="#1d4ed8" stroke="#60a5fa" stroke-width="2.5"/>
+      <line x1="110" y1="58" x2="110" y2="126" stroke="#0f172a" stroke-width="2.5"/>
+      <ellipse cx="98" cy="82" rx="6" ry="14" fill="rgba(147,197,253,0.3)"/>
+      <path d="M88 62 Q110 44 132 62 Z" fill="#1e3a8a" stroke="#93c5fd" stroke-width="2"/>
+      <circle cx="110" cy="44" r="11" fill="#1e40af" stroke="#93c5fd" stroke-width="2"/>
+      <path d="M104 34 L94 18 M116 34 L126 18" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "nigeria_grasshoppers",
+    dish: "Spiced Grasshoppers",
+    country: "Nigeria",
+    flag: "🇳🇬",
+    clue: "Crunchy fried grasshoppers spiced with pepper and ginger, sold in bags at bustling West African markets.",
+    fact: "Harvested during the dry season, grasshoppers are a popular, affordable protein snack in northern regions.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#0c1f14"/>
+      <path d="M114 78 L148 34 L178 114 L196 120" stroke="#4ade80" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M74 88 L62 118 M94 90 L90 118" stroke="#22c55e" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cx="120" cy="80" rx="38" ry="14" fill="#15803d" stroke="#86efac" stroke-width="2"/>
+      <ellipse cx="82" cy="74" rx="18" ry="14" fill="#16a34a" stroke="#86efac" stroke-width="2"/>
+      <ellipse cx="58" cy="68" rx="12" ry="14" fill="#22c55e" stroke="#bbf7d0" stroke-width="2"/>
+      <circle cx="54" cy="62" r="4" fill="#facc15" stroke="#0f172a" stroke-width="1.2"/>
+      <path d="M52 54 L40 40 M58 53 L52 38" stroke="#bef264" stroke-width="2" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "china_silkworms",
+    dish: "Silkworm Pupae",
+    country: "China",
+    flag: "🇨🇳",
+    clue: "Stir-fried or skewered silkworm pupae—a traditional byproduct of the ancient silk industry.",
+    fact: "After silk threads are unwound from cocoons, the protein-packed pupae are roasted with cumin and chili.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#1f150f"/>
+      <ellipse cx="110" cy="78" rx="64" ry="30" fill="#fef3c7" stroke="#f59e0b" stroke-width="2.5"/>
+      <path d="M76 52 Q84 78 76 104 M98 48 Q106 78 98 108 M120 48 Q128 78 120 108 M142 52 Q150 78 142 104" stroke="#d97706" stroke-width="2.5" fill="none"/>
+      <circle cx="62" cy="74" r="3.5" fill="#78350f"/>
+      <path d="M52 78 Q38 72 32 80" stroke="#fbbf24" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <text x="110" y="132" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700" font-family="sans-serif">SILKWORM PUPA</text>
+    </svg>`
+  },
+  {
+    id: "philippines_bee_larvae",
+    dish: "Bee Larvae (Adobo)",
+    country: "Philippines",
+    flag: "🇵🇭",
+    clue: "Soft, creamy bee larvae cooked with soy sauce, vinegar, and garlic in a traditional adobo style.",
+    fact: "Harvested from wild honeycombs in rural provinces, bee larvae are rich in amino acids and B vitamins.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#1f1708"/>
+      <g fill="rgba(250,204,21,0.18)" stroke="#f59e0b" stroke-width="2">
+        <polygon points="75,38 97,50 97,76 75,88 53,76 53,50"/>
+        <polygon points="119,38 141,50 141,76 119,88 97,76 97,50"/>
+        <polygon points="163,38 185,50 185,76 163,88 141,76 141,50"/>
+        <polygon points="97,76 119,88 119,114 97,126 75,114 75,88"/>
+        <polygon points="141,76 163,88 163,114 141,126 119,114 119,88"/>
+      </g>
+      <path d="M68 62 Q75 52 82 64 Q80 76 70 72" fill="#fef9c3" stroke="#eab308" stroke-width="2"/>
+      <path d="M112 62 Q119 52 126 64 Q124 76 114 72" fill="#fef9c3" stroke="#eab308" stroke-width="2"/>
+      <path d="M90 100 Q97 90 104 102 Q102 114 92 110" fill="#fef9c3" stroke="#eab308" stroke-width="2"/>
+      <path d="M134 100 Q141 90 148 102 Q146 114 136 110" fill="#fef9c3" stroke="#eab308" stroke-width="2"/>
+    </svg>`
+  },
+  {
+    id: "colombia_hormigas_culonas",
+    dish: "Hormigas Culonas (Giant Ants)",
+    country: "Colombia",
+    flag: "🇨🇴",
+    clue: "Roasted 'big-bottomed' leafcutter queen ants—a famous crunchy specialty from the Santander region.",
+    fact: "Collected once a year during the spring rainy season, they are toasted in clay pans with salt and taste like roasted peanuts!",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#1c1210"/>
+      <g stroke="#f87171" stroke-width="2.4" fill="none" stroke-linecap="round">
+        <path d="M100 62 L76 44 L62 52"/><path d="M98 72 L72 74 L60 88"/><path d="M100 82 L76 104 L66 122"/>
+        <path d="M120 62 L144 44 L158 52"/><path d="M122 72 L148 74 L160 88"/><path d="M120 82 L144 104 L154 122"/>
+      </g>
+      <ellipse cx="110" cy="108" rx="25" ry="26" fill="#991b1b" stroke="#fca5a5" stroke-width="2.2"/>
+      <ellipse cx="110" cy="70" rx="11" ry="13" fill="#b91c1c" stroke="#fca5a5" stroke-width="2"/>
+      <circle cx="110" cy="42" r="12" fill="#dc2626" stroke="#fca5a5" stroke-width="2"/>
+      <path d="M102 32 L90 20 L80 26 M118 32 L130 20 L140 26" stroke="#fca5a5" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "australia_honeypot_ants",
+    dish: "Honeypot Ants",
+    country: "Australia",
+    flag: "🇦🇺",
+    clue: "Desert ants whose swollen golden abdomens store sweet nectar—a traditional Indigenous bush tucker treat.",
+    fact: "Biting the translucent golden abdomen gives a burst of sweet honey-like nectar in the middle of the Outback!",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#1e150a"/>
+      <g stroke="#fbbf24" stroke-width="2.4" fill="none" stroke-linecap="round">
+        <path d="M90 74 L74 52 M86 82 L68 88 M92 90 L78 114"/>
+        <path d="M114 74 L126 52 M118 82 L134 88"/>
+      </g>
+      <circle cx="144" cy="84" r="34" fill="rgba(250,204,21,0.82)" stroke="#fef08a" stroke-width="2.5"/>
+      <ellipse cx="134" cy="70" rx="10" ry="6" transform="rotate(-25 134 70)" fill="rgba(255,255,255,0.45)"/>
+      <ellipse cx="96" cy="80" rx="14" ry="10" fill="#92400e" stroke="#fbbf24" stroke-width="2"/>
+      <circle cx="68" cy="76" r="11" fill="#b45309" stroke="#fbbf24" stroke-width="2"/>
+      <path d="M60 68 L44 54 M60 72 L40 72" stroke="#fde68a" stroke-width="2" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "uk_protein_bars",
+    dish: "Insect Protein Bars",
+    country: "United Kingdom",
+    flag: "🇬🇧",
+    clue: "Modern chocolate and berry energy bars baked with finely ground cricket flour—no whole bugs visible!",
+    fact: "Sold in eco-friendly supermarkets and gyms across Europe and Britain as a sustainable alternative to whey protein.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#0f172a"/>
+      <rect x="34" y="42" width="152" height="66" rx="10" fill="#78350f" stroke="#fbbf24" stroke-width="2.5"/>
+      <rect x="34" y="42" width="100" height="66" rx="10" fill="#1e3a8a" stroke="#38bdf8" stroke-width="2.5"/>
+      <text x="84" y="72" text-anchor="middle" fill="#4ade80" font-size="13" font-weight="800" font-family="sans-serif">CRICKET</text>
+      <text x="84" y="89" text-anchor="middle" fill="#f8fafc" font-size="11" font-weight="700" font-family="sans-serif">PROTEIN BAR</text>
+      <circle cx="152" cy="64" r="4" fill="#fcd34d"/><circle cx="168" cy="78" r="4" fill="#fcd34d"/><circle cx="150" cy="88" r="3.5" fill="#fcd34d"/>
+      <path d="M134 42 L142 54 L134 68 L142 82 L134 96 L142 108" stroke="#38bdf8" stroke-width="2" fill="none"/>
+    </svg>`
+  },
+  {
+    id: "japan_inago",
+    dish: "Inago (Glazed Rice Grasshoppers)",
+    country: "Japan",
+    flag: "🇯🇵",
+    clue: "Rice-field grasshoppers simmered in sweet soy sauce and sugar (tsukudani) and served over warm rice.",
+    fact: "A classic countryside dish in Nagano and Yamagata prefectures—sweet, savory, and wonderfully crispy.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#16111c"/>
+      <path d="M48 92 Q110 144 172 92 Z" fill="#dc2626" stroke="#fca5a5" stroke-width="2.2"/>
+      <ellipse cx="110" cy="92" rx="62" ry="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+      <g transform="translate(54,30) scale(0.5)">
+        <path d="M114 78 L148 34 L178 114" stroke="#b45309" stroke-width="8" fill="none" stroke-linecap="round"/>
+        <ellipse cx="120" cy="80" rx="38" ry="14" fill="#78350f" stroke="#f59e0b" stroke-width="3"/>
+        <ellipse cx="76" cy="74" rx="18" ry="14" fill="#92400e" stroke="#fbbf24" stroke-width="3"/>
+      </g>
+      <line x1="146" y1="24" x2="188" y2="66" stroke="#fde68a" stroke-width="3" stroke-linecap="round"/>
+      <line x1="158" y1="20" x2="196" y2="58" stroke="#fde68a" stroke-width="3" stroke-linecap="round"/>
+    </svg>`
+  },
+  {
+    id: "china_cockroaches",
+    dish: "Crispy Cockroaches",
+    country: "China",
+    flag: "🇨🇳",
+    clue: "Farm-raised cockroaches double-fried until crispy and served as a specialty dish or used in traditional medicine.",
+    fact: "Modern indoor farms raise millions of clean, grain-fed cockroaches for both protein food and pharmaceuticals.",
+    svg: `<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
+      <rect width="220" height="150" rx="12" fill="#1a1410"/>
+      <path d="M104 34 Q78 14 48 20 M116 34 Q142 14 172 20" stroke="#fbbf24" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <g stroke="#d97706" stroke-width="2.6" fill="none" stroke-linecap="round">
+        <path d="M88 58 L62 46 L52 58"/><path d="M84 78 L56 82 L48 98"/><path d="M88 100 L62 118 L54 134"/>
+        <path d="M132 58 L158 46 L168 58"/><path d="M136 78 L164 82 L172 98"/><path d="M132 100 L158 118 L166 134"/>
+      </g>
+      <ellipse cx="110" cy="88" rx="25" ry="38" fill="#7c2d12" stroke="#fb923c" stroke-width="2.2"/>
+      <line x1="110" y1="54" x2="110" y2="124" stroke="#431407" stroke-width="1.8"/>
+      <ellipse cx="110" cy="48" rx="18" ry="12" fill="#9a3412" stroke="#fdba74" stroke-width="2"/>
+      <path d="M102 124 L96 136 M118 124 L124 136" stroke="#fb923c" stroke-width="2.2" stroke-linecap="round"/>
+    </svg>`
+  }
+];
+
+function startWorldBugs() {
+  const deck = [...WORLD_BUG_CUISINE].sort(() => Math.random() - 0.5);
+  worldBugState = {
+    tab: "quiz", // "quiz" | "atlas"
+    deck,
+    index: 0,
+    score: 0,
+    answered: false,
+    chosenCountry: null,
+    options: [],
+    completed: false
+  };
+  prepareWorldBugRound();
+  renderWorldBugs();
+}
+
+function prepareWorldBugRound() {
+  const s = worldBugState;
+  const item = s.deck[s.index];
+  if (!item) return;
+  const distractors = WORLD_BUG_COUNTRIES
+    .filter(c => c.name !== item.country)
+    .sort(() => Math.random() - 0.5)
+    .slice(0, 3);
+  const correctObj = { name: item.country, flag: item.flag };
+  s.options = [correctObj, ...distractors].sort(() => Math.random() - 0.5);
+  s.answered = false;
+  s.chosenCountry = null;
+}
+
+function renderWorldBugs() {
+  cleanupListeners();
+  const s = worldBugState;
+
+  const bodyHTML = s.tab === "quiz" ? renderWorldBugsQuizHTML() : renderWorldBugsAtlasHTML();
+
+  appContainer.innerHTML = `
+    <div class="top-bar-row">
+      <button class="action-btn btn-inline" id="btn-back-hub">← Back to Hub</button>
+      <span class="meta-strip" style="margin:0; color:var(--neon-green);">WORLD SCORE: ${s.score} / ${s.deck.length}</span>
+    </div>
+    <div class="reading-container animate-pop">
+      <h2 style="margin-bottom:0.35rem;">🌍 World Bug Cuisine — Where Are They Eaten?</h2>
+      <p style="color:var(--text-muted); margin-top:0; font-size:0.95rem;">People around the globe eat over 1,900 insect species. Match each edible insect dish to its country!</p>
+
+      <div class="toolbar-row" style="margin-bottom:1.2rem;">
+        <button class="action-btn btn-inline ${s.tab === "quiz" ? "btn-accent" : ""}" data-wb-tab="quiz">🎯 Guess the Country (${s.index + 1}/${s.deck.length})</button>
+        <button class="action-btn btn-inline ${s.tab === "atlas" ? "btn-accent" : ""}" data-wb-tab="atlas">🗺️ World Bug Atlas (12)</button>
+      </div>
+
+      ${bodyHTML}
+    </div>
+  `;
+
+  document.getElementById("btn-back-hub").addEventListener("click", renderMenu);
+  appContainer.querySelectorAll("[data-wb-tab]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      s.tab = btn.dataset.wbTab;
+      renderWorldBugs();
+    });
+  });
+
+  if (s.tab === "quiz") {
+    bindWorldBugsQuizEvents();
+  }
+}
+
+function renderWorldBugsQuizHTML() {
+  const s = worldBugState;
+  if (s.completed) {
+    return `
+      <div style="text-align:center; padding:1.5rem 0;">
+        <div style="font-size:3.6rem; margin-bottom:0.4rem;">🌍</div>
+        <h2>World Bug Tour Complete!</h2>
+        <p style="font-size:1.15rem; color:#e2e8f0;">You matched <strong style="color:var(--neon-green);">${s.score} / ${s.deck.length}</strong> edible insect dishes to their home countries!</p>
+        <div class="nav-buttons" style="max-width:460px; margin:1.4rem auto 0 auto;">
+          <button class="action-btn" id="btn-wb-replay">Play Again</button>
+          <button class="action-btn btn-correct" id="btn-wb-atlas">Explore World Atlas</button>
+        </div>
+      </div>
+    `;
+  }
+
+  const item = s.deck[s.index];
+  const isCorrect = s.chosenCountry === item.country;
+
+  return `
+    <div style="text-align:center;">
+      <div class="meta-strip">
+        <span>DISH ${s.index + 1} OF ${s.deck.length}</span>
+        <span style="color:var(--neon-amber);">WHICH COUNTRY EATS THIS?</span>
+      </div>
+
+      <div style="max-width:320px; margin:0.6rem auto 0.85rem auto; border-radius:16px; overflow:hidden; border:2px solid rgba(56,189,248,0.45); box-shadow:0 10px 28px rgba(0,0,0,0.45);">
+        ${item.svg}
+      </div>
+
+      <h3 style="margin:0.35rem 0; color:#fff; font-size:1.35rem;">${escHtml(item.dish)}</h3>
+      <p style="color:#cbd5e1; max-width:560px; margin:0 auto 1.1rem auto; font-size:0.95rem; line-height:1.5;">
+        💡 <em>${escHtml(item.clue)}</em>
+      </p>
+
+      <div class="card-grid" style="grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:12px;">
+        ${s.options.map(opt => {
+          let extraClass = "";
+          if (s.answered) {
+            if (opt.name === item.country) extraClass = "btn-correct";
+            else if (opt.name === s.chosenCountry) extraClass = "btn-wrong";
+          }
+          return `
+            <button class="action-btn wb-country-opt ${extraClass}" data-country="${escHtml(opt.name)}" ${s.answered ? "disabled" : ""} style="margin-top:0; padding:0.95rem 1rem; font-size:1.05rem; display:flex; align-items:center; justify-content:center; gap:10px;">
+              <span style="font-size:1.55rem; line-height:1;">${opt.flag}</span>
+              <span>${escHtml(opt.name)}</span>
+            </button>
+          `;
+        }).join("")}
+      </div>
+
+      ${s.answered ? `
+        <div class="inline-feedback ${isCorrect ? "ok" : "bad"}" style="margin-top:1rem;">
+          ${isCorrect
+            ? `✓ Correct! ${item.flag} <strong>${escHtml(item.country)}</strong> is famous for ${escHtml(item.dish)} (+15 BP).`
+            : `✗ Good guess! The answer is ${item.flag} <strong>${escHtml(item.country)}</strong>.`
+          }
+        </div>
+        <div style="margin:0.85rem auto 1rem auto; max-width:600px; padding:0.85rem 1rem; border-radius:12px; background:rgba(15,23,42,0.7); border:1px solid rgba(56,189,248,0.28); color:#e2e8f0; font-size:0.93rem; line-height:1.55;">
+          ${escHtml(item.fact)}
+        </div>
+        <button class="action-btn btn-correct" id="btn-wb-next" style="max-width:300px;">
+          ${s.index === s.deck.length - 1 ? "Finish World Tour 🏆" : "Next Dish →"}
+        </button>
+      ` : ""}
+    </div>
+  `;
+}
+
+function bindWorldBugsQuizEvents() {
+  const s = worldBugState;
+  const item = s.deck[s.index];
+
+  document.getElementById("btn-wb-replay")?.addEventListener("click", startWorldBugs);
+  document.getElementById("btn-wb-atlas")?.addEventListener("click", () => {
+    s.tab = "atlas";
+    renderWorldBugs();
+  });
+
+  appContainer.querySelectorAll(".wb-country-opt").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (s.answered) return;
+      s.answered = true;
+      s.chosenCountry = btn.dataset.country;
+      if (s.chosenCountry === item.country) {
+        s.score++;
+        updateXP(15);
+        showToast(`Correct! ${item.flag} ${item.country} (+15 BP)`, "success");
+      } else {
+        showToast(`Answer: ${item.flag} ${item.country}`, "error");
+      }
+      renderWorldBugs();
+    });
+  });
+
+  document.getElementById("btn-wb-next")?.addEventListener("click", () => {
+    if (s.index < s.deck.length - 1) {
+      s.index++;
+      prepareWorldBugRound();
+    } else {
+      s.completed = true;
+      updateXP(35);
+      showToast("World Bug Tour Complete! +35 Bio Points Bonus!", "success");
+    }
+    renderWorldBugs();
+  });
+}
+
+function renderWorldBugsAtlasHTML() {
+  return `
+    <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(230px, 1fr)); gap:14px;">
+      ${WORLD_BUG_CUISINE.map(item => `
+        <div style="border-radius:14px; overflow:hidden; background:rgba(15,23,42,0.8); border:1px solid rgba(148,163,184,0.22); display:flex; flex-direction:column;">
+          <div style="width:100%; aspect-ratio:220/150; overflow:hidden;">${item.svg}</div>
+          <div style="padding:0.85rem; flex:1; display:flex; flex-direction:column; gap:6px;">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+              <span style="display:inline-flex; align-items:center; gap:6px; padding:3px 10px; border-radius:999px; background:rgba(56,189,248,0.16); border:1px solid rgba(56,189,248,0.4); color:#7dd3fc; font-weight:800; font-size:0.8rem;">
+                <span style="font-size:1.1rem; line-height:1;">${item.flag}</span> ${escHtml(item.country)}
+              </span>
+            </div>
+            <strong style="color:#fff; font-size:1.05rem; margin-top:2px;">${escHtml(item.dish)}</strong>
+            <div style="font-size:0.82rem; color:#cbd5e1; line-height:1.45;">${escHtml(item.fact)}</div>
           </div>
         </div>
       `).join("")}
